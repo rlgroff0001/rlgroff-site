@@ -1,6 +1,11 @@
 <!DOCTYPE html>
 <html lang="en" class="scroll-smooth">
 <head>
+    <!-- =====================================================================
+         1. DOCUMENT METADATA, FONTS & STYLING CONFIGURATION
+         Loads Tailwind CSS, Google Fonts (Cinzel & Inter), Lucide Icons, 
+         and defines custom color palette ("forge") and glow effects.
+    ====================================================================== -->
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Forge | Men's Christian Mentorship Initiative</title>
@@ -60,7 +65,11 @@
 </head>
 <body class="bg-forge-900 text-slate-100 antialiased selection:bg-forge-amber selection:text-forge-900">
 
-    <!-- Navigation Header -->
+    <!-- =====================================================================
+         2. FIXED TOP NAVIGATION BAR
+         Includes brand logo, anchor links to page sections, desktop CTA, 
+         and collapsible mobile navigation drawer.
+    ====================================================================== -->
     <header class="fixed top-0 left-0 right-0 z-40 bg-forge-900/90 backdrop-blur-md border-b border-forge-700/60">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-20">
@@ -80,6 +89,7 @@
                     <a href="#about-groff" class="text-slate-300 hover:text-forge-amberGlow transition-colors">About</a>
                     <a href="#how-it-works" class="text-slate-300 hover:text-forge-amberGlow transition-colors">How It Works</a>
                     <a href="#pillars" class="text-slate-300 hover:text-forge-amberGlow transition-colors">Core Pillars</a>
+                    <a href="#pipeline" class="text-slate-300 hover:text-forge-amberGlow transition-colors">2027 Schedule</a>
                 </nav>
 
                 <!-- Header CTA Button -->
@@ -103,6 +113,7 @@
             <a href="#about-groff" class="block text-slate-300 hover:text-forge-amber py-2">About</a>
             <a href="#how-it-works" class="block text-slate-300 hover:text-forge-amber py-2">How It Works</a>
             <a href="#pillars" class="block text-slate-300 hover:text-forge-amber py-2">Core Pillars</a>
+            <a href="#pipeline" class="block text-slate-300 hover:text-forge-amber py-2">2027 Schedule</a>
             <a href="#framework" class="block w-full text-center mt-2 px-5 py-3 rounded text-xs uppercase tracking-wider font-bold bg-forge-amber text-forge-900">
                 Apply as Mentor / Mentee
             </a>
@@ -112,7 +123,11 @@
     <!-- Main Content Container -->
     <main class="pt-20">
 
-        <!-- HERO SECTION -->
+        <!-- =====================================================================
+             3. HERO BANNER & VALUE PROPOSITION
+             Displays Proverbs 27:17 headline, Forge 1 open status badge, 
+             primary CTAs, and 4 program trust indicators.
+        ====================================================================== -->
         <section class="relative min-h-[90vh] flex items-center justify-center bg-radial-forge overflow-hidden py-20 px-4">
             <div class="absolute inset-0 bg-[linear-gradient(to_right,#1b202a_1px,transparent_1px),linear-gradient(to_bottom,#1b202a_1px,transparent_1px)] bg-[size:4rem_4rem] [mask-image:radial-gradient(ellipse_60%_50%_at_50%_40%,#000_70%,transparent_100%)] opacity-30"></div>
             
@@ -129,7 +144,7 @@
                 </h1>
 
                 <p class="max-w-3xl mx-auto text-lg sm:text-xl text-slate-300 font-normal leading-relaxed">
-                    The Forge is an intentional, time-tested Christian mentorship framework designed to forge men into faithful stewards, strategic leaders, and resilient spiritual warriors.
+                    The Forge is an intentional, battle-tested Christian mentorship framework designed to forge men into faithful stewards, strategic leaders, and resilient spiritual warriors.
                 </p>
 
                 <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
@@ -152,7 +167,7 @@
                     </div>
                     <div class="p-4 bg-forge-800/40 rounded border border-forge-700/40">
                         <div class="heading-font text-2xl font-bold text-forge-amber">Strategic</div>
-                        <div class="text-xs text-forge-muted mt-1 uppercase tracking-wide">Trusted Leadership Roots</div>
+                        <div class="text-xs text-forge-muted mt-1 uppercase tracking-wide">Military Leadership Roots</div>
                     </div>
                     <div class="p-4 bg-forge-800/40 rounded border border-forge-700/40">
                         <div class="heading-font text-2xl font-bold text-forge-amber">Routine</div>
@@ -162,7 +177,11 @@
             </div>
         </section>
 
-        <!-- CORE PILLARS SECTION -->
+        <!-- =====================================================================
+             4. THE THREE PILLARS OF THE FORGE
+             3-column grid highlighting Biblical Stewardship, Tactical One-to-One 
+             Accountability, and Battle-Tested Leadership.
+        ====================================================================== -->
         <section id="pillars" class="py-24 bg-forge-800/40 border-y border-forge-700/50 relative">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
@@ -212,9 +231,9 @@
                             <div class="w-14 h-14 rounded-md bg-forge-700/70 border border-forge-600 flex items-center justify-center text-forge-amber mb-6 group-hover:bg-forge-amber group-hover:text-forge-900 transition-colors">
                                 <i data-lucide="compass" class="w-7 h-7"></i>
                             </div>
-                            <h4 class="heading-font text-xl font-bold text-white mb-3">Time-Tested Leadership</h4>
+                            <h4 class="heading-font text-xl font-bold text-white mb-3">Battle-Tested Leadership</h4>
                             <p class="text-slate-400 text-sm leading-relaxed mb-6">
-                                Drawing upon trusted command principles, social science research, and deep theological reflection to build men who remain steady in times of cultural shift and trial.
+                                Drawing upon military command principles, social science research, and deep theological reflection to build men who remain steady in times of cultural shift and trial.
                             </p>
                         </div>
                         <ul class="space-y-2 text-xs text-slate-300 pt-4 border-t border-forge-700">
@@ -226,7 +245,13 @@
             </div>
         </section>
 
-        <!-- THE FRAMEWORK & HOW IT WORKS -->
+        <!-- =====================================================================
+             5. HOW THE FORGE OPERATES (3-STEP INTERACTIVE PROCESS)
+             Features clickable cards with expandable drawers for:
+             - Step 01: Matching & Vetting (Smith/Anvil/Iron Pairing Covenant)
+             - Step 02: 9-Week Guided Crucible (BetterMan 3-Phase Roadmap)
+             - Step 03: Rhythm of Accountability (60-Minute Weekly Cadence)
+        ====================================================================== -->
         <section id="how-it-works" class="py-24 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
                 <h2 class="text-xs font-bold uppercase tracking-widest text-forge-amber">The Mentorship Roadmap</h2>
@@ -345,7 +370,7 @@
                         <div class="flex items-center justify-between">
                             <span class="heading-font text-4xl font-black text-forge-amber">03</span>
                             <span id="step3-badge" class="text-[10px] font-bold uppercase tracking-wider text-forge-amber bg-forge-amber/10 px-2.5 py-1 rounded group-hover:bg-forge-amber group-hover:text-forge-900 transition-all">
-                                + Life Rhythm
+                                + Battle Rhythm
                             </span>
                         </div>
                         <h4 class="heading-font text-xl font-bold text-white group-hover:text-forge-amber transition-colors">Rhythm of Accountability</h4>
@@ -371,14 +396,18 @@
             </div>
         </section>
 
-      <!-- LINEAGE & FOUNDATIONS SECTION -->
+        <!-- =====================================================================
+             6. LINEAGE & FOUNDATIONS SECTION
+             Details the theological roots (Dr. Robert Lewis & Men's Fraternity), 
+             the local Forge Initiative team roster, and the Four Marks of Authentic Manhood.
+        ====================================================================== -->
         <section id="about-groff" class="py-24 bg-forge-800/60 border-t border-forge-700/60 relative">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <!-- Section Header -->
                 <div class="text-center max-w-3xl mx-auto mb-16">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forge-amber/10 border border-forge-amber/30 text-forge-amber text-xs font-semibold uppercase tracking-widest mb-4">
-                        <i data-lucide="award" class="w-4 h-4"></i> Built on Time-Tested Foundations
+                        <i data-lucide="award" class="w-4 h-4"></i> Built on Battle-Tested Foundations
                     </div>
                     <h2 class="heading-font text-3xl sm:text-5xl font-extrabold text-white tracking-tight uppercase">
                         Standing on the Shoulders of Giants
@@ -410,7 +439,7 @@
                         </blockquote>
                     </div>
 
-                   <!-- Right Card: The Forge Team -->
+                    <!-- Right Card: The Forge Team -->
                     <div class="bg-forge-900/80 border border-forge-700/70 border-l-4 border-l-sky-500 rounded-xl p-8 flex flex-col justify-between shadow-xl">
                         <div>
                             <div class="text-sky-400 text-xs font-bold uppercase tracking-widest mb-2">
@@ -420,21 +449,22 @@
                                 The Forge Initiative Team
                             </h3>
                             <p class="text-slate-300 text-base leading-relaxed mb-6">
-                                The Forge synthesizes Robert Lewis’s time-tested <strong class="text-white">BetterMan</strong> curriculum with high-stakes trusted leadership, corporate discipline, and intense one-to-one accountability to forge men for today's culture.
+                                The Forge synthesizes Robert Lewis’s time-tested <strong class="text-white">BetterMan</strong> curriculum with high-stakes military leadership, corporate discipline, and intense one-to-one accountability to forge men for today's culture.
                             </p>
                         </div>
                         
                         <div class="pt-4 border-t border-forge-700/50">
-                            <div class="text-xs text-slate-400 uppercase tracking-wider mb-3 font-semibold">Leader Roster &amp; Anvils</div>
+                            <div class="text-xs text-slate-400 uppercase tracking-wider mb-3 font-semibold">Initiative Roster &amp; Authors</div>
                             <div class="flex flex-wrap gap-2">
-                                <a href="forge-card.html?id=bowers" class="px-3 py-1 bg-forge-800 hover:bg-forge-amber hover:text-forge-950 text-forge-amber font-bold text-xs rounded-md border border-forge-700 transition-colors shadow-sm">BOWERS</a>
-                                <a href="forge-card.html?id=fyler" class="px-3 py-1 bg-forge-800 hover:bg-forge-amber hover:text-forge-950 text-forge-amber font-bold text-xs rounded-md border border-forge-700 transition-colors shadow-sm">FYLER</a>
-                                <a href="forge-card.html?id=groff" class="px-3 py-1 bg-forge-800 hover:bg-forge-amber hover:text-forge-950 text-forge-amber font-bold text-xs rounded-md border border-forge-700 transition-colors shadow-sm">GROFF</a>
-                                <a href="forge-card.html?id=mcclain" class="px-3 py-1 bg-forge-800 hover:bg-forge-amber hover:text-forge-950 text-forge-amber font-bold text-xs rounded-md border border-forge-700 transition-colors shadow-sm">MCCLAIN</a>
-                                <a href="forge-card.html?id=torkelson" class="px-3 py-1 bg-forge-800 hover:bg-forge-amber hover:text-forge-950 text-forge-amber font-bold text-xs rounded-md border border-forge-700 transition-colors shadow-sm">TORKELSON</a>
+                                <span class="px-3 py-1 bg-forge-800 text-forge-amber font-bold text-xs rounded-md border border-forge-700">BOWERS</span>
+                                <span class="px-3 py-1 bg-forge-800 text-forge-amber font-bold text-xs rounded-md border border-forge-700">FYLER</span>
+                                <span class="px-3 py-1 bg-forge-800 text-forge-amber font-bold text-xs rounded-md border border-forge-700">GROFF</span>
+                                <span class="px-3 py-1 bg-forge-800 text-forge-amber font-bold text-xs rounded-md border border-forge-700">MCCLAIN</span>
+                                <span class="px-3 py-1 bg-forge-800 text-forge-amber font-bold text-xs rounded-md border border-forge-700">TORKELSON</span>
                             </div>
                         </div>
                     </div>
+
                 </div>
 
                 <!-- 4 Marks Banner -->
@@ -460,50 +490,266 @@
 
             </div>
         </section>
-<!-- THE FORGE DYNAMIC Life RHYTHM & PIPELINE -->
+
+        <!-- =====================================================================
+             7. 2027 COHORT SCHEDULE & ENROLLMENT (THE FOUR TABLES)
+             Lists all four 2027 cohorts (Matthew, Mark, Luke, John), meeting 
+             Wednesdays at 6:30 AM at Trinity Wellsprings Church (Seminar Room), 
+             complete with exact Week 1–9 Wednesday dates for each table.
+        ====================================================================== -->
         <section id="pipeline" class="py-20 bg-forge-900/90 border-t border-b border-forge-700/60">
             <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                 
                 <!-- Header -->
                 <div class="text-center max-w-3xl mx-auto mb-14">
                     <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forge-amber/10 border border-forge-amber/30 text-forge-amber text-xs font-semibold uppercase tracking-widest mb-3">
-                        Intentional 12-Week Rhythm
+                        Wednesdays at 6:30 AM • Trinity Wellsprings Church
                     </div>
                     <h3 class="heading-font text-3xl sm:text-4xl font-extrabold text-white uppercase tracking-tight">
-                        Cohort Schedule &amp; Enrollment
+                        2027 Cohort Schedule &amp; Enrollment
                     </h3>
                     <p class="mt-3 text-slate-400 text-base leading-relaxed">
-                        The Forge operates on a strict 12-week schedule: an application and vetting window, a 9-week intensive crucible, and a reset period before the next launch.
+                        All cohorts meet for <strong class="text-slate-200">9 consecutive Wednesdays at 6:30 AM</strong> in the <strong class="text-slate-200">Seminar Room at Trinity Wellsprings Church</strong>, followed by a 3-week vetting and reset window before the next Table launches.
                     </p>
                 </div>
 
-                <!-- Dynamic Grid Container -->
-                <div id="cohort-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
-                    <!-- JavaScript auto-populates dynamic cards here -->
+                <!-- Cohort Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-12">
+                    
+                    <!-- FORGE 1: TABLE OF MATTHEW -->
+                    <div class="bg-forge-800/90 border-2 border-forge-amber rounded-xl p-6 relative flex flex-col justify-between shadow-xl shadow-forge-amber/5">
+                        <div class="absolute -top-3 right-4 px-3 py-0.5 bg-forge-amber text-forge-900 font-black text-[10px] uppercase rounded-full tracking-wider shadow">
+                            Recruiting Open
+                        </div>
+                        <div>
+                            <div class="text-forge-amber text-xs font-bold uppercase tracking-wider mb-1">Starts: WED, JAN 13, 2027</div>
+                            <h4 class="heading-font text-xl font-bold text-white mb-2">Forge 1: Table of Matthew</h4>
+                            
+                            <!-- Time & Location Box -->
+                            <div class="bg-forge-900/90 border border-forge-700/80 rounded-lg p-3 mb-4 space-y-1.5 text-xs">
+                                <div class="flex items-center gap-2 text-forge-amberGlow font-semibold">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 shrink-0"></i>
+                                    <span>Wednesdays • 6:30 AM</span>
+                                </div>
+                                <div class="flex items-start gap-2 text-slate-300">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-forge-amber shrink-0 mt-0.5"></i>
+                                    <span>Trinity Wellsprings Church, Seminar Room</span>
+                                </div>
+                            </div>
+
+                            <!-- Key Enrollment Dates -->
+                            <ul class="space-y-1.5 text-xs text-slate-300 mb-4 border-t border-forge-700/60 pt-3">
+                                <li class="flex justify-between">
+                                    <span class="text-slate-400">Apps Close:</span>
+                                    <strong class="text-white">Dec 28, 2026</strong>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span class="text-slate-400">Vetting:</span>
+                                    <span class="text-slate-300">Dec 29 – Jan 12</span>
+                                </li>
+                            </ul>
+
+                            <!-- 9 Wednesday Dates -->
+                            <div class="border-t border-forge-700/60 pt-3 mb-4">
+                                <div class="text-[10px] font-bold uppercase tracking-wider text-forge-amber mb-2">9-Week Session Dates</div>
+                                <ol class="space-y-1 text-xs text-slate-200 font-mono">
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 1:</span> <span>Wed, Jan 13</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 2:</span> <span>Wed, Jan 20</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 3:</span> <span>Wed, Jan 27</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 4:</span> <span>Wed, Feb 3</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 5:</span> <span>Wed, Feb 10</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 6:</span> <span>Wed, Feb 17</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 7:</span> <span>Wed, Feb 24</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 8:</span> <span>Wed, Mar 3</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-400">Wk 9:</span> <span>Wed, Mar 10</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-forge-700/60 text-[11px] font-bold text-forge-amber flex items-center justify-between">
+                            <span>Status: Accepting Iron &amp; Anvils</span>
+                        </div>
+                    </div>
+
+                    <!-- FORGE 2: TABLE OF MARK -->
+                    <div class="bg-forge-800/50 border border-forge-700/60 rounded-xl p-6 flex flex-col justify-between opacity-95">
+                        <div>
+                            <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Starts: WED, APR 7, 2027</div>
+                            <h4 class="heading-font text-xl font-bold text-slate-200 mb-2">Forge 2: Table of Mark</h4>
+                            
+                            <!-- Time & Location Box -->
+                            <div class="bg-forge-900/70 border border-forge-700/60 rounded-lg p-3 mb-4 space-y-1.5 text-xs">
+                                <div class="flex items-center gap-2 text-slate-200 font-semibold">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 text-forge-amber shrink-0"></i>
+                                    <span>Wednesdays • 6:30 AM</span>
+                                </div>
+                                <div class="flex items-start gap-2 text-slate-400">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-forge-amber shrink-0 mt-0.5"></i>
+                                    <span>Trinity Wellsprings Church, Seminar Room</span>
+                                </div>
+                            </div>
+
+                            <!-- Key Enrollment Dates -->
+                            <ul class="space-y-1.5 text-xs text-slate-400 mb-4 border-t border-forge-700/60 pt-3">
+                                <li class="flex justify-between">
+                                    <span>Apps Open:</span>
+                                    <strong class="text-slate-300">Mar 15, 2027</strong>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Vetting:</span>
+                                    <span>Mar 29 – Apr 6</span>
+                                </li>
+                            </ul>
+
+                            <!-- 9 Wednesday Dates -->
+                            <div class="border-t border-forge-700/60 pt-3 mb-4">
+                                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">9-Week Session Dates</div>
+                                <ol class="space-y-1 text-xs text-slate-300 font-mono">
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 1:</span> <span>Wed, Apr 7</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 2:</span> <span>Wed, Apr 14</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 3:</span> <span>Wed, Apr 21</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 4:</span> <span>Wed, Apr 28</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 5:</span> <span>Wed, May 5</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 6:</span> <span>Wed, May 12</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 7:</span> <span>Wed, May 19</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 8:</span> <span>Wed, May 26</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 9:</span> <span>Wed, Jun 2</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-forge-700/60 text-[11px] font-semibold text-slate-400 flex items-center justify-between">
+                            <span>Status: Spring 2027 Cycle</span>
+                        </div>
+                    </div>
+
+                    <!-- FORGE 3: TABLE OF LUKE -->
+                    <div class="bg-forge-800/40 border border-forge-700/50 rounded-xl p-6 flex flex-col justify-between opacity-90">
+                        <div>
+                            <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Starts: WED, JUN 30, 2027</div>
+                            <h4 class="heading-font text-xl font-bold text-slate-200 mb-2">Forge 3: Table of Luke</h4>
+                            
+                            <!-- Time & Location Box -->
+                            <div class="bg-forge-900/70 border border-forge-700/60 rounded-lg p-3 mb-4 space-y-1.5 text-xs">
+                                <div class="flex items-center gap-2 text-slate-200 font-semibold">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 text-forge-amber shrink-0"></i>
+                                    <span>Wednesdays • 6:30 AM</span>
+                                </div>
+                                <div class="flex items-start gap-2 text-slate-400">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-forge-amber shrink-0 mt-0.5"></i>
+                                    <span>Trinity Wellsprings Church, Seminar Room</span>
+                                </div>
+                            </div>
+
+                            <!-- Key Enrollment Dates -->
+                            <ul class="space-y-1.5 text-xs text-slate-400 mb-4 border-t border-forge-700/60 pt-3">
+                                <li class="flex justify-between">
+                                    <span>Apps Open:</span>
+                                    <strong class="text-slate-300">Jun 7, 2027</strong>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Vetting:</span>
+                                    <span>Jun 21 – Jun 29</span>
+                                </li>
+                            </ul>
+
+                            <!-- 9 Wednesday Dates -->
+                            <div class="border-t border-forge-700/60 pt-3 mb-4">
+                                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">9-Week Session Dates</div>
+                                <ol class="space-y-1 text-xs text-slate-300 font-mono">
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 1:</span> <span>Wed, Jun 30</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 2:</span> <span>Wed, Jul 7</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 3:</span> <span>Wed, Jul 14</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 4:</span> <span>Wed, Jul 21</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 5:</span> <span>Wed, Jul 28</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 6:</span> <span>Wed, Aug 4</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 7:</span> <span>Wed, Aug 11</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 8:</span> <span>Wed, Aug 18</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 9:</span> <span>Wed, Aug 25</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-forge-700/60 text-[11px] font-semibold text-slate-400 flex items-center justify-between">
+                            <span>Status: Summer 2027 Cycle</span>
+                        </div>
+                    </div>
+
+                    <!-- FORGE 4: TABLE OF JOHN -->
+                    <div class="bg-forge-800/40 border border-forge-700/50 rounded-xl p-6 flex flex-col justify-between opacity-90">
+                        <div>
+                            <div class="text-slate-400 text-xs font-bold uppercase tracking-wider mb-1">Starts: WED, SEP 22, 2027</div>
+                            <h4 class="heading-font text-xl font-bold text-slate-200 mb-2">Forge 4: Table of John</h4>
+                            
+                            <!-- Time & Location Box -->
+                            <div class="bg-forge-900/70 border border-forge-700/60 rounded-lg p-3 mb-4 space-y-1.5 text-xs">
+                                <div class="flex items-center gap-2 text-slate-200 font-semibold">
+                                    <i data-lucide="clock" class="w-3.5 h-3.5 text-forge-amber shrink-0"></i>
+                                    <span>Wednesdays • 6:30 AM</span>
+                                </div>
+                                <div class="flex items-start gap-2 text-slate-400">
+                                    <i data-lucide="map-pin" class="w-3.5 h-3.5 text-forge-amber shrink-0 mt-0.5"></i>
+                                    <span>Trinity Wellsprings Church, Seminar Room</span>
+                                </div>
+                            </div>
+
+                            <!-- Key Enrollment Dates -->
+                            <ul class="space-y-1.5 text-xs text-slate-400 mb-4 border-t border-forge-700/60 pt-3">
+                                <li class="flex justify-between">
+                                    <span>Apps Open:</span>
+                                    <strong class="text-slate-300">Aug 30, 2027</strong>
+                                </li>
+                                <li class="flex justify-between">
+                                    <span>Vetting:</span>
+                                    <span>Sep 13 – Sep 21</span>
+                                </li>
+                            </ul>
+
+                            <!-- 9 Wednesday Dates -->
+                            <div class="border-t border-forge-700/60 pt-3 mb-4">
+                                <div class="text-[10px] font-bold uppercase tracking-wider text-slate-400 mb-2">9-Week Session Dates</div>
+                                <ol class="space-y-1 text-xs text-slate-300 font-mono">
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 1:</span> <span>Wed, Sep 22</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 2:</span> <span>Wed, Sep 29</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 3:</span> <span>Wed, Oct 6</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 4:</span> <span>Wed, Oct 13</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 5:</span> <span>Wed, Oct 20</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 6:</span> <span>Wed, Oct 27</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 7:</span> <span>Wed, Nov 3</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 8:</span> <span>Wed, Nov 10</span></li>
+                                    <li class="flex justify-between"><span class="text-slate-500">Wk 9:</span> <span>Wed, Nov 17</span></li>
+                                </ol>
+                            </div>
+                        </div>
+                        <div class="pt-3 border-t border-forge-700/60 text-[11px] font-semibold text-slate-400 flex items-center justify-between">
+                            <span>Status: Fall 2027 Cycle</span>
+                        </div>
+                    </div>
+
                 </div>
 
             </div>
         </section>
 
-        <!-- APPLICATION & INTEREST FORM INLINE SECTION -->
+        <!-- =====================================================================
+             8. APPLICATION & INVITATION REQUEST FORM
+             Wired to Formspree (ID: mrebgwjq) for asynchronous submission. 
+             Allows applicants to choose Mentee (Iron) or Mentor (Anvil).
+        ====================================================================== -->
         <section id="framework" class="py-24 max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="bg-gradient-to-b from-forge-800 to-forge-900 border border-forge-amber/40 rounded-2xl p-8 sm:p-12 shadow-2xl relative overflow-hidden">
                 <div class="absolute top-0 right-0 w-64 h-64 bg-forge-amber/5 rounded-full filter blur-3xl pointer-events-none"></div>
 
                 <div class="text-center max-w-2xl mx-auto space-y-4 mb-10">
-                    <h3 class="heading-font text-3xl font-bold text-white uppercase">Request an Invitation to The Forge</h3>
+                    <h3 class="heading-font text-3xl font-bold text-white">REQUEST AN INVITATION TO THE FORGE</h3>
                     <p class="text-slate-300 text-sm">
-                        Applications are reviewed to ensure strong alignment between mentors and mentees. Select your intended role below to apply for <strong id="form-cohort-label" class="text-forge-amber">Forge 1: Table of Matthew</strong>.
+                        Applications are reviewed to ensure strong alignment between mentors and mentees. Select your intended role below to join Forge 1 (Table of Matthew).
                     </p>
                 </div>
 
                 <form id="landing-apply-form" action="https://formspree.io/f/mrebgwjq" method="POST" class="space-y-6 max-w-xl mx-auto">
                     <input type="hidden" name="_subject" value="New The Forge Application Received">
-                    <input type="hidden" name="target_cohort" id="target_cohort" value="Forge 1: Table of Matthew">
 
                     <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
                         <div>
-                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">First &amp; Last Name</label>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">First & Last Name</label>
                             <input type="text" name="name" required placeholder="John Doe" class="w-full bg-forge-900 border border-forge-700 focus:border-forge-amber rounded px-4 py-3 text-white placeholder-slate-500 text-sm focus:outline-none focus:ring-1 focus:ring-forge-amber">
                         </div>
                         <div>
@@ -518,7 +764,7 @@
                             <label class="cursor-pointer border border-forge-700 bg-forge-900/50 p-4 rounded text-center hover:border-forge-amber has-[:checked]:border-forge-amber has-[:checked]:bg-forge-amber/10 transition-all">
                                 <input type="radio" name="role" value="Mentee (Iron)" checked class="hidden">
                                 <div class="font-bold text-sm text-white">Mentee (Iron)</div>
-                                <div class="text-[11px] text-slate-400 mt-1">Seeking growth &amp; direction</div>
+                                <div class="text-[11px] text-slate-400 mt-1">Seeking growth & direction</div>
                             </label>
                             <label class="cursor-pointer border border-forge-700 bg-forge-900/50 p-4 rounded text-center hover:border-forge-amber has-[:checked]:border-forge-amber has-[:checked]:bg-forge-amber/10 transition-all">
                                 <input type="radio" name="role" value="Mentor (Anvil)" class="hidden">
@@ -529,7 +775,7 @@
                     </div>
 
                     <div>
-                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Brief Background &amp; Mentorship Goals</label>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-slate-300 mb-2">Brief Background & Mentorship Goals</label>
                         <textarea name="background_and_goals" rows="3" placeholder="Tell us briefly about your current season of life, profession, and spiritual goals..." class="w-full bg-forge-900 border border-forge-700 focus:border-forge-amber rounded px-4 py-3 text-white placeholder-slate-500 text-sm focus:outline-none focus:ring-1 focus:ring-forge-amber"></textarea>
                     </div>
 
@@ -548,7 +794,9 @@
 
     </main>
 
-    <!-- Footer -->
+    <!-- =====================================================================
+         9. SITE FOOTER
+    ====================================================================== -->
     <footer class="bg-forge-950 border-t border-forge-800 py-12 text-center text-slate-500 text-xs space-y-4">
         <div class="flex items-center justify-center gap-2">
             <div class="w-6 h-6 rounded bg-forge-amber/20 flex items-center justify-center text-forge-amber">
@@ -559,134 +807,26 @@
         <p>&copy; The Forge Mentorship Initiative. All rights reserved.</p>
     </footer>
 
-    <!-- JavaScript & Controllers -->
+    <!-- =====================================================================
+         10. INTERACTIVE JAVASCRIPT CONTROLLERS
+         - Initializes Lucide SVG icons safely on page load
+         - Controls mobile menu visibility
+         - Toggles expandable drawers for Steps 1, 2, and 3
+         - Handles AJAX Formspree submission and inline status messages
+    ====================================================================== -->
     <script>
-      // Auto-Calculating 12-Week Schedule Engine (Immediate Forge 1 Launch + Standardized Future Windows)
-    (function generateForgeSchedule() {
-        const tables = ["Table of Matthew", "Table of Mark", "Table of Luke", "Table of John"];
-        const anchorDate = new Date("2027-01-11T00:00:00");
-        const cycleDays = 84; // 12 weeks
-        const today = new Date();
-
-        const diffTime = today - anchorDate;
-        const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
-        
-        let currentCycleIndex = 0;
-        if (diffDays > 0) {
-            currentCycleIndex = Math.floor(diffDays / cycleDays);
-            
-            // Switch active recruiting focus 28 days before the NEXT launch (on Applications Open date)
-            const daysIntoCycle = diffDays % cycleDays;
-            if (daysIntoCycle >= 56) {
-                currentCycleIndex += 1;
-            }
-        }
-
-        const grid = document.getElementById("cohort-grid");
-        if (!grid) return;
-
-        let html = "";
-        let activeCohortName = "";
-
-        for (let i = 0; i < 4; i++) {
-            const cohortNumber = currentCycleIndex + i + 1;
-            const tableName = tables[(cohortNumber - 1) % 4];
-            const fullCohortName = `Forge ${cohortNumber}: ${tableName}`;
-
-            if (i === 0) activeCohortName = fullCohortName;
-
-            // Launch Date
-            const launchDate = new Date(anchorDate);
-            launchDate.setDate(anchorDate.getDate() + ((currentCycleIndex + i) * cycleDays));
-
-            // Application Open Date (28 days before launch)
-            const appOpenDate = new Date(launchDate);
-            appOpenDate.setDate(launchDate.getDate() - 28);
-
-            // Application Close Date (14 days before launch)
-            const appCloseDate = new Date(launchDate);
-            appCloseDate.setDate(launchDate.getDate() - 14);
-
-            // Vetting Window (13 days before launch to 1 day before launch)
-            const vettingStartDate = new Date(appCloseDate);
-            vettingStartDate.setDate(appCloseDate.getDate() + 1);
-
-            const vettingEndDate = new Date(launchDate);
-            vettingEndDate.setDate(launchDate.getDate() - 1);
-
-            // 9-Week Crucible End Date
-            const crucibleEndDate = new Date(launchDate);
-            crucibleEndDate.setDate(launchDate.getDate() + 62);
-
-            const fmt = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).toUpperCase();
-            const fmtShort = (d) => d.toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
-
-            const isPrimary = (i === 0);
-            
-            // For Forge 1 inaugural run, display "Open Now"
-            let openDateText = fmtShort(appOpenDate);
-            if (cohortNumber === 1 && today < launchDate) {
-                openDateText = "Open Now";
-            }
-
-            html += `
-                <div class="${isPrimary ? 'bg-forge-800/90 border-2 border-forge-amber shadow-xl shadow-forge-amber/5' : 'bg-forge-800/40 border border-forge-700/60 opacity-90'} rounded-xl p-6 relative flex flex-col justify-between">
-                    ${isPrimary ? `<div class="absolute -top-3 right-4 px-3 py-0.5 bg-forge-amber text-forge-900 font-black text-[10px] uppercase rounded-full tracking-wider shadow">Recruiting Open</div>` : ''}
-                    <div>
-                        <div class="${isPrimary ? 'text-forge-amber' : 'text-slate-400'} text-xs font-bold uppercase tracking-wider mb-1">
-                            Launch Date: ${fmt(launchDate)}
-                        </div>
-                        <h4 class="heading-font text-xl font-bold ${isPrimary ? 'text-white' : 'text-slate-200'} mb-3">
-                            ${fullCohortName}
-                        </h4>
-                        
-                        <ul class="space-y-2 text-xs text-slate-300 mb-4 border-t border-forge-700/60 pt-3">
-                            <li class="flex justify-between">
-                                <span class="text-slate-400">Applications Open:</span>
-                                <strong class="${cohortNumber === 1 ? 'text-forge-amber' : 'text-slate-300'}">${openDateText}</strong>
-                            </li>
-                            <li class="flex justify-between">
-                                <span class="text-slate-400">Applications Close:</span>
-                                <strong class="text-white">${fmtShort(appCloseDate)}</strong>
-                            </li>
-                            <li class="flex justify-between">
-                                <span class="text-slate-400">Vetting &amp; Matching:</span>
-                                <span class="text-slate-300">${fmtShort(vettingStartDate)} – ${fmtShort(vettingEndDate)}</span>
-                            </li>
-                            <li class="flex justify-between">
-                                <span class="text-slate-400">9-Week Crucible:</span>
-                                <span class="text-slate-300">${fmtShort(launchDate)} – ${fmtShort(crucibleEndDate)}</span>
-                            </li>
-                        </ul>
-                    </div>
-                    <div class="pt-3 border-t border-forge-700/60 text-[11px] font-bold ${isPrimary ? 'text-forge-amber' : 'text-slate-400'} flex items-center justify-between">
-                        <span>${isPrimary ? 'Status: Accepting Iron & Anvils' : 'Status: Scheduled Cycle'}</span>
-                    </div>
-                </div>
-            `;
-        }
-
-        grid.innerHTML = html;
-
-            // Sync form hidden input and label text with current active cohort
-            const hiddenField = document.getElementById("target_cohort");
-            const formLabel = document.getElementById("form-cohort-label");
-            if (activeCohortName) {
-                if (hiddenField) hiddenField.value = activeCohortName;
-                if (formLabel) formLabel.innerText = activeCohortName;
-            }
-        })();
-
-        // Icon initialization & toggles
+        // Render Lucide icons after DOM content is parsed
         document.addEventListener("DOMContentLoaded", function() {
             lucide.createIcons();
         });
 
+        // Mobile Navigation Drawer Toggle
         function toggleMobileMenu() {
             const menu = document.getElementById('mobile-menu');
-            if (menu) menu.classList.toggle('hidden');
+            menu.classList.toggle('hidden');
         }
 
+        // Step 01 Drawer Toggle (Matching & Vetting)
         function toggleStep1Drawer() {
             const drawer = document.getElementById('step1-drawer');
             const badge = document.getElementById('step1-badge');
@@ -700,6 +840,7 @@
             }
         }
 
+        // Step 02 Drawer Toggle (9-Week Guided Crucible)
         function toggleStep2Curriculum() {
             const drawer = document.getElementById('step2-curriculum-drawer');
             const badge = document.getElementById('step2-chevron');
@@ -713,6 +854,7 @@
             }
         }
 
+        // Step 03 Drawer Toggle (Rhythm of Accountability)
         function toggleStep3Drawer() {
             const drawer = document.getElementById('step3-drawer');
             const badge = document.getElementById('step3-badge');
@@ -722,11 +864,11 @@
                 if (badge) badge.innerHTML = '✕ Close';
             } else {
                 drawer.style.display = 'none';
-                if (badge) badge.innerHTML = '+ Life Rhythm';
+                if (badge) badge.innerHTML = '+ Battle Rhythm';
             }
         }
 
-        // Formspree Async Submission Handler
+        // Formspree Asynchronous Submission Handler
         document.getElementById('landing-apply-form').addEventListener('submit', async function(e) {
             e.preventDefault();
             const form = e.target;
@@ -746,9 +888,8 @@
                 });
 
                 if (response.ok) {
-                    const activeCohort = document.getElementById("target_cohort")?.value || "Forge 1";
                     feedback.className = 'text-center p-3 text-sm rounded font-medium bg-emerald-950/80 border border-emerald-500/50 text-emerald-300';
-                    feedback.innerText = `Application received! We will be in touch with you shortly regarding ${activeCohort}.`;
+                    feedback.innerText = 'Application received! We will be in touch with you shortly regarding Forge 1.';
                     feedback.classList.remove('hidden');
                     form.reset();
                     submitBtn.innerText = 'Submit Application';
