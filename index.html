@@ -4,8 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>R.L. GROFF – Author, Social Scientist, Teacher, Believer</title>
-
-
+<link rel="icon" type="image/png" href="favicon.png">
 
 <style>
     /* Permanent dark theme palette */
@@ -16,6 +15,10 @@
         --header-bg: #1a1412;       /* dark mahogany */
         --muted-bg: #2a221d;        /* warm umber */
         --card-bg: #1e1a17;         /* aged leather */
+    }
+
+    html {
+        scroll-behavior: smooth;
     }
 
     body {
@@ -29,7 +32,7 @@
     header {
         background: var(--header-bg);
         color: var(--text-color);
-        padding: 40px 20px 30px;
+        padding: 40px 20px 36px;
         text-align: center;
         border-bottom: 6px solid var(--accent-color);
         position: relative;
@@ -38,40 +41,52 @@
 
     header h1 {
         font-size: 3rem;
-        margin: 0 0 10px;
+        margin: 0 0 8px;
         letter-spacing: 2px;
+        position: relative;
+        z-index: 6;
+    }
+
+    header .subtitle {
+        font-size: 1.35rem;
+        font-weight: normal;
+        margin: 0 0 12px;
+        color: var(--accent-color);
+        position: relative;
+        z-index: 6;
     }
 
     header p {
         margin: 0;
         font-style: italic;
+        position: relative;
+        z-index: 6;
     }
 
     /* Header motif using favicon image */
-.header-motif {
-    position: absolute;
-    top: 20px;
-    left: 50%;
-    transform: translateX(-50%);
-    width: 160px;
-    height: 160px;
-    border-radius: 50%;
-    border: 2px solid rgba(200, 169, 107, 0.4);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    opacity: 0.25;
-    pointer-events: none;
-    z-index: 5;
-}
+    .header-motif {
+        position: absolute;
+        top: 20px;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 160px;
+        height: 160px;
+        border-radius: 50%;
+        border: 2px solid rgba(200, 169, 107, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0.25;
+        pointer-events: none;
+        z-index: 5;
+    }
 
-.motif-image {
-    width: 100%;
-    height: 100%;
-    object-fit: contain;
-    opacity: 0.45;
-}
-
+    .motif-image {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+        opacity: 0.45;
+    }
 
     /* Ribbon motif */
     .header-ribbon {
@@ -92,7 +107,7 @@
 
     nav {
         background: var(--muted-bg);
-        padding: 10px;
+        padding: 12px 10px;
         text-align: center;
         border-bottom: 1px solid var(--accent-color);
         position: sticky;
@@ -101,14 +116,15 @@
     }
 
     nav a {
-        margin: 0 15px;
+        margin: 0 14px;
         text-decoration: none;
         color: var(--text-color);
         font-weight: bold;
-        font-size: 1.05rem;
+        font-size: 1.02rem;
     }
 
     nav a:hover {
+        color: var(--accent-color);
         text-decoration: underline;
     }
 
@@ -122,18 +138,61 @@
         font-size: 2rem;
         border-bottom: 2px solid var(--accent-color);
         padding-bottom: 5px;
-        margin-bottom: 20px;
+        margin-bottom: 22px;
+    }
+
+    h3.category-heading {
+        font-size: 1.4rem;
+        color: var(--accent-color);
+        margin: 32px 0 16px;
+        letter-spacing: 0.5px;
+    }
+
+    /* Featured Release Spotlight */
+    .featured-release {
+        background: linear-gradient(145deg, #1e1a17 0%, #171311 100%);
+        border: 1px solid var(--accent-color);
+        border-left: 6px solid var(--accent-color);
+        border-radius: 4px;
+        padding: 28px;
+        box-shadow: 0 4px 16px rgba(0,0,0,0.45);
+        display: flex;
+        gap: 28px;
+        align-items: center;
+        flex-wrap: wrap;
+    }
+
+    .featured-cover {
+        width: 190px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 4px;
+        border: 1px solid var(--accent-color);
+        box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+    }
+
+    .featured-badge {
+        display: inline-block;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        color: #1a1412;
+        background: var(--accent-color);
+        padding: 3px 10px;
+        border-radius: 3px;
+        font-weight: bold;
+        margin-bottom: 10px;
     }
 
     .two-column {
         display: grid;
-        grid-template-columns: minmax(0, 2fr) minmax(0, 1.5fr);
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1.3fr);
         gap: 30px;
     }
 
     .book-grid {
         display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
         gap: 24px;
     }
 
@@ -143,65 +202,101 @@
         border: 1px solid var(--accent-color);
         border-radius: 4px;
         box-shadow: 0 2px 6px rgba(0,0,0,0.35);
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
     }
 
     .book-cover {
         width: 100%;
         max-height: 320px;
-        object-fit: auto;
+        object-fit: contain;
         border-radius: 4px;
         margin-bottom: 12px;
-        border: 1px solid var(--accent-color);
+        background: #14110f;
+        border: 1px solid rgba(200, 169, 107, 0.45);
     }
 
     .book-meta {
         font-size: 0.9rem;
         font-style: italic;
         color: #d0c1ad;
+        margin-top: -6px;
+    }
+
+    .author-portrait {
+        width: 100%;
+        max-width: 190px;
+        height: auto;
+        border-radius: 4px;
+        border: 1px solid var(--accent-color);
+        filter: sepia(80%) contrast(95%) brightness(90%);
+        margin-bottom: 16px;
+        display: block;
     }
 
     .blog-entry {
-        margin-bottom: 18px;
+        margin-bottom: 22px;
     }
 
-    .blog-entry-title {
-        font-weight: bold;
+    .blog-entry h3 {
+        margin-bottom: 8px;
+        color: var(--accent-color);
     }
 
-    .blog-entry-date {
-        font-size: 0.85rem;
-        font-style: italic;
-        color: #cfbda0;
+    hr.blog-divider {
+        border: 0;
+        height: 1px;
+        background: rgba(200, 169, 107, 0.35);
+        margin: 24px 0;
     }
 
     ul {
         padding-left: 18px;
     }
 
+    ul li {
+        margin-bottom: 8px;
+    }
+
     input[type="email"],
     input[type="text"] {
         font-family: "Georgia", serif;
-        padding: 8px 10px;
+        padding: 9px 12px;
         border-radius: 3px;
         border: 1px solid var(--accent-color);
         background: #1b1816;
         color: var(--text-color);
         width: 100%;
-        max-width: 320px;
+        max-width: 340px;
+        box-sizing: border-box;
     }
 
     button {
-        padding: 8px 18px;
+        padding: 9px 20px;
         border-radius: 20px;
         border: none;
         background: var(--accent-color);
         color: #1a1412;
         font-family: "Georgia", serif;
+        font-weight: bold;
         cursor: pointer;
+        margin-top: 8px;
     }
 
     button:hover {
         opacity: 0.9;
+    }
+
+    .button-outline {
+        background: transparent;
+        color: var(--accent-color);
+        border: 1px solid var(--accent-color);
+        margin-left: 8px;
+    }
+
+    .button-outline:hover {
+        background: rgba(200, 169, 107, 0.15);
     }
 
     footer {
@@ -221,6 +316,14 @@
         header h1 {
             font-size: 2.2rem;
         }
+        nav a {
+            display: inline-block;
+            margin: 4px 10px;
+        }
+        .featured-release {
+            justify-content: center;
+            text-align: left;
+        }
     }
 </style>
 </head>
@@ -234,17 +337,18 @@
 
     <div class="header-ribbon"></div>
 
-    <h1 style="text-align: center;">R. L. GROFF</h1>
-    <h2 style="text-align: center; font-weight: normal;">
+    <h1>R. L. GROFF</h1>
+    <div class="subtitle">
         Author · Social Scientist · Teacher · Believer
-    </h2>
-    <p style="text-align: center;">
+    </div>
+    <p>
         Illuminating the quiet intersections of faith, truth, and the unseen currents of the human soul.
     </p>
 </header>
 
 <nav>
     <a href="#home">Home</a>
+    <a href="#featured">Upcoming Release</a>
     <a href="#about">About</a>
     <a href="#books">Books</a>
     <a href="#speaking">Speaking &amp; Teaching</a>
@@ -253,172 +357,223 @@
     <a href="#contact">Contact</a>
 </nav>
 
-
-<section id="about">
-  <h2>About the Author</h2>
-
-  <div class="two-column" style="display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap;">
-
-    <!-- Left Column: Full Bio -->
-    <div style="flex: 2; min-width: 280px;">
-      <p>
-        I am a retired U.S. Army Colonel, author, social scientist,
-        college professor and follower of Christ. Over the course of my career I served
-        as a strategic leader, researcher, and mentor, helping others think clearly
-        about stewardship, responsibility, and the quiet weight of leadership and command.
-      </p>
-      <p>
-        My academic work includes a Bachelor of Science in Business from The Ohio State University,
-        a Master of Science in Business from Central Michigan University, and doctoral candidacy (ABD) in
-        health administration, also from Central Michigan University. I now write at the intersection of faith, 
-		lived experiences, moral courage, and the unseen spiritual realities that press in on everyday life.
-      </p>
-      <p>
-        On the page, I am drawn to contemplative endings, open questions, and stories that invite
-        readers back to Scripture, prayer, and reflection - long after the final chapter closes.
-      </p>
+<!-- FEATURED UPCOMING RELEASE -->
+<section id="featured">
+    <div class="featured-release">
+        <div style="flex: 0 0 auto;">
+            <img src="cover-seraphim.png" alt="Cover of SERAPHIM" class="featured-cover">
+        </div>
+        <div style="flex: 1; min-width: 260px;">
+            <span class="featured-badge">Forthcoming Release</span>
+            <h2 style="margin-top: 0; border-bottom: none; padding-bottom: 0; margin-bottom: 4px;">SERAPHIM</h2>
+            <p class="book-meta">Science Fiction · Hard-Science Thriller · Theology</p>
+            <p>
+                An impossible heat signature beneath the Polar Ice Sheets isn’t a geological anomaly, 
+                but a deliberate signal. When Elias and Lucian lead a covert drilling expedition three miles 
+                into the dark, their instruments contradict everything modern science says is possible. Blending 
+                hard-science thriller with modern UAP explanation, <em>SERAPHIM</em> explores what happens when humanity 
+                opens a door left waiting since before recorded history.
+            </p>
+            <a href="#newsletter">
+                <button>Join the Pre-Order List</button>
+            </a>
+            <a href="#little-green-men">
+                <button class="button-outline">Read the Author’s Note</button>
+            </a>
+        </div>
     </div>
-
-    <!-- Right Column: Summary + Photo at the Bottom -->
-    <div style="flex: 1; min-width: 220px;">
-      <h3>At a Glance</h3>
-      <ul style="list-style-type: none; padding-left: 0; margin: 0 0 1.5rem 0;">
-        <li><strong>Background:</strong> Retired U.S. Army Colonel</li>
-        <li><strong>Vocation:</strong> Author, teacher, social scientist, believer</li>
-        <li><strong>Themes:</strong> Faith, truth, spiritual warfare, stewardship, leadership</li>
-        <li><strong>Teaching:</strong> Strategic management, leadership, ethics</li>
-        <li><strong>Passion:</strong> Reflections that disturb complacency and stir deep thought</li>
-      </ul>
-    </div>
-
-  </div>
 </section>
 
+<!-- ABOUT THE AUTHOR -->
+<section id="about">
+    <h2>About the Author</h2>
+
+    <div class="two-column">
+        <!-- Left Column: Full Bio -->
+        <div>
+            <p>
+                I am a retired U.S. Army Colonel, author, social scientist,
+                college professor and follower of Christ. Over the course of my career I served
+                as a strategic leader, researcher, and mentor, helping others think clearly
+                about stewardship, responsibility, and the quiet weight of leadership and command.
+            </p>
+            <p>
+                My academic work includes a Bachelor of Science in Business from The Ohio State University,
+                a Master of Science in Business from Central Michigan University, and doctoral candidacy (ABD) in
+                health administration, also from Central Michigan University. I now write at the intersection of faith, 
+                lived experiences, moral courage, and the unseen spiritual realities that press in on everyday life.
+            </p>
+            <p>
+                On the page, I am drawn to contemplative endings, open questions, and stories that invite
+                readers back to Scripture, prayer, and reflection—long after the final chapter closes.
+            </p>
+        </div>
+
+        <!-- Right Column: Portrait + At a Glance -->
+        <div class="card">
+            <div>
+                <img src="rob-groff-bw.png" alt="Robert Groff author photo" class="author-portrait">
+                <h3 style="margin-top: 0;">At a Glance</h3>
+                <ul style="list-style-type: none; padding-left: 0; margin: 0;">
+                    <li><strong>Background:</strong> Retired U.S. Army Colonel</li>
+                    <li><strong>Vocation:</strong> Author, teacher, social scientist, believer</li>
+                    <li><strong>Themes:</strong> Faith, truth, spiritual warfare, stewardship, leadership</li>
+                    <li><strong>Teaching:</strong> Strategic management, leadership, ethics</li>
+                    <li><strong>Passion:</strong> Reflections that disturb complacency and stir deep thought</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- BOOKS -->
 <section id="books">
     <h2>Books</h2>
+
+    <h3 class="category-heading">Fiction</h3>
     <div class="book-grid">
+
+        <!-- SERAPHIM -->
+        <div class="card">
+            <div>
+                <img src="cover-seraphim.png" alt="Cover of Seraphim" class="book-cover">
+                <h3>SERAPHIM</h3>
+                <p class="book-meta">Science Fiction · Theology · Coming Soon</p>
+                <p>
+                    An impossible heat signature beneath the Polar Ice Sheets isn’t a geological anomaly, 
+                    but a deliberate signal. When Elias and Lucian lead a covert drilling expedition three miles 
+                    into the dark, their instruments contradict everything modern science says is possible. Blending 
+                    hard-science thriller with modern UAP explanation, <em>SERAPHIM</em> explores what happens when humanity 
+                    opens a door left waiting since before recorded history.
+                </p>
+            </div>
+            <a href="#newsletter">
+                <button>Notify Me on Release</button>
+            </a>
+        </div>
 
         <!-- Where Light Collides -->
         <div class="card">
-            <img src="cover-where-light-collides1.png" alt="Cover of Where Light Collides" class="book-cover">
-            <h3>Where Light Collides</h3>
-            <p class="book-meta">Christian Hope · Contemplative</p>
-            <p>
-                A quiet, searching novel that follows a wounded Soldier colliding with faith, loss, 
-                and the haunting sense that God may be much nearer than he imagines. Through moments of silence, memory, 
-                and fragile hope, this story explores the pressing light of grace and invites reflection long 
-                after the final page is turned.
-            </p>
-            <a href="https://www.amazon.com/dp/B0GDQDXRNP" target="_blank">
+            <div>
+                <img src="cover-where-light-collides1.png" alt="Cover of Where Light Collides" class="book-cover">
+                <h3>Where Light Collides</h3>
+                <p class="book-meta">Christian Hope · Contemplative</p>
+                <p>
+                    A quiet, searching novel that follows a wounded Soldier colliding with faith, loss, 
+                    and the haunting sense that God may be much nearer than he imagines. Through moments of silence, memory, 
+                    and fragile hope, this story explores the pressing light of grace and invites reflection long 
+                    after the final page is turned.
+                </p>
+            </div>
+            <a href="https://www.amazon.com/dp/B0GDQDXRNP" target="_blank" rel="noopener">
                 <button>Buy on Amazon</button>
             </a>
         </div>
 
         <!-- The Azazel Codex -->
         <div class="card">
-            <img src="cover-the-azazel-codex1.png" alt="Cover of The Azazel Codex" class="book-cover">
-            <h3>The Azazel Codex</h3>
-            <p class="book-meta">Spiritual Horror · Supernatural</p>
-            <p>
-                An ancient name, a forbidden text, and a modern age that has forgotten
-                the lethality of spiritual conflict. <em>The Azazel Codex</em> weaves theology 
-                and suspense to confront readers with what is really at stake in the 
-                unseen realm; a shadow that lingers, challenging everything you think you know about
-                spiritual warfare.
-            </p>
-            <a href="https://www.amazon.com/dp/B0GG3HRY62" target="_blank">
+            <div>
+                <img src="cover-the-azazel-codex1.png" alt="Cover of The Azazel Codex" class="book-cover">
+                <h3>The Azazel Codex</h3>
+                <p class="book-meta">Spiritual Horror · Supernatural</p>
+                <p>
+                    An ancient name, a forbidden text, and a modern age that has forgotten
+                    the lethality of spiritual conflict. <em>The Azazel Codex</em> weaves theology 
+                    and suspense to confront readers with what is really at stake in the 
+                    unseen realm; a shadow that lingers, challenging everything you think you know about
+                    spiritual warfare.
+                </p>
+            </div>
+            <a href="https://www.amazon.com/dp/B0GG3HRY62" target="_blank" rel="noopener">
                 <button>Buy on Amazon</button>
             </a>
         </div>
 
         <!-- The Liturgy of Water -->
         <div class="card">
-            <img src="cover-liturgy-of-water3.png" alt="The Liturgy of Water" class="book-cover">
-            <h3>The Liturgy of Water</h3>
-            <p class="book-meta">Spiritual Journey for Truth</p>
-            <p>
-                The ontological mystery of water — older than light, deeper than belief. A father’s 
-                letters and a son’s resistance reveal what we inherit and what we must discover 
-                for ourselves. A meditation on origins and the depths beneath everything we think 
-                we understand about the Triune God, approached through wonder rather than doctrine.
-                The waters keep whispering the truth of our becoming, and of the God who is eternal.
-            </p>
-            <a href="https://www.amazon.com/Liturgy-Water-R-L-Groff/dp/B0GNGCG9R8" target="_blank">
+            <div>
+                <img src="cover-liturgy-of-water3.png" alt="The Liturgy of Water" class="book-cover">
+                <h3>The Liturgy of Water</h3>
+                <p class="book-meta">Spiritual Journey for Truth</p>
+                <p>
+                    The ontological mystery of water — older than light, deeper than belief. A father’s 
+                    letters and a son’s resistance reveal what we inherit and what we must discover 
+                    for ourselves. A meditation on origins and the depths beneath everything we think 
+                    we understand about the Triune God, approached through wonder rather than doctrine.
+                    The waters keep whispering the truth of our becoming, and of the God who is eternal.
+                </p>
+            </div>
+            <a href="https://www.amazon.com/Liturgy-Water-R-L-Groff/dp/B0GNGCG9R8" target="_blank" rel="noopener">
                 <button>Buy on Amazon</button>
             </a>
         </div>
-        
+
+    </div>
+
+    <h3 class="category-heading">Nonfiction</h3>
+    <div class="book-grid">
+
         <!-- On Leadership -->
         <div class="card">
-            <img src="cover-on-leadership1.png" alt="Cover of On Leadership: A Simple Prose for the Masses" class="book-cover">
-            <h3>On Leadership</h3>
-            <p class="book-meta">Nonfiction · Leadership · 3rd Edition</p>
-            <p>
-                A concise, accessible exploration of leadership grounded in lived experience
-                rather than abstract theory. Drawing from more than three decades of military
-                service and organizational stewardship, this book distills the essential
-                practices of effective leaders into clear, memorable prose for readers at every
-                level.
-            </p>
-            <a href="https://www.amazon.com/dp/B0G4JSRWMJ" target="_blank">
+            <div>
+                <img src="cover-on-leadership1.png" alt="Cover of On Leadership: A Simple Prose for the Masses" class="book-cover">
+                <h3>On Leadership</h3>
+                <p class="book-meta">Nonfiction · Leadership · 3rd Edition</p>
+                <p>
+                    A concise, accessible exploration of leadership grounded in lived experience
+                    rather than abstract theory. Drawing from more than three decades of military
+                    service and organizational stewardship, this book distills the essential
+                    practices of effective leaders into clear, memorable prose for readers at every
+                    level.
+                </p>
+            </div>
+            <a href="https://www.amazon.com/dp/B0G4JSRWMJ" target="_blank" rel="noopener">
                 <button>Buy on Amazon</button>
             </a>
         </div>
 
         <!-- Between Flesh and Philosophy -->
         <div class="card">
-            <img src="cover-between-flesh3.png" alt="Cover of Between Flesh and Philosophy" class="book-cover">
-            <h3>Between Flesh and Philosophy</h3>
-            <p class="book-meta">Nonfiction · Ethics · Cultural Analysis</p>
-            <p>
-                A thoughtful, measured exploration of identity, embodiment, and the modern
-                struggle to reconcile human experience with competing philosophical claims.
-                Drawing from leadership, theology, and lived experience, this work examines how
-                individuals and institutions can steward identity with clarity, compassion, and
-                moral courage in an age of cultural confusion.
-            </p>
-            <a href="https://www.amazon.com/dp/B0GF1G73KV" target="_blank">
+            <div>
+                <img src="cover-between-flesh3.png" alt="Cover of Between Flesh and Philosophy" class="book-cover">
+                <h3>Between Flesh and Philosophy</h3>
+                <p class="book-meta">Nonfiction · Ethics · Cultural Analysis</p>
+                <p>
+                    A thoughtful, measured exploration of identity, embodiment, and the modern
+                    struggle to reconcile human experience with competing philosophical claims.
+                    Drawing from leadership, theology, and lived experience, this work examines how
+                    individuals and institutions can steward identity with clarity, compassion, and
+                    moral courage in an age of cultural confusion.
+                </p>
+            </div>
+            <a href="https://www.amazon.com/dp/B0GF1G73KV" target="_blank" rel="noopener">
                 <button>Buy on Amazon</button>
             </a>
-		</div>
-		
-		 <!-- SERAPHIM -->
-        <div class="card">
-            <img src="cover-seraphim.png" alt="Cover of Seraphim" class="book-cover">
-            <h3>SERAPHIM</h3>
-            <p class="book-meta">Science fiction · Theology</p>
-            <p>
-				An impossible heat signature beneath the Polar Ice Sheets isn’t a geological anomaly, 
-				but a deliberate signal. When Elias and Lucian lead a covert drilling expedition three miles 
-				into the dark, their instruments contradict everything modern science says is possible. Blending 
-				hard-science thriller with modern UAP explanation, SERAPHIM explores what happens when humanity 
-				opens a door left waiting since before recorded history.
-            </p>
+        </div>
 
-                <button>Coming Soon to Amazon</button>
-            </a>
- 		</div>
-
-		 <!-- The Helioterran Effect -->
+        <!-- The Helioterran Effect -->
         <div class="card">
-            <img src="Helioterran_Effect.png" alt="Cover of The Helioterran Effect" class="book-cover">
-            <h3>The Helioterran Effect</h3>
-            <p class="book-meta">Nonfiction · Science · Thermodynamics</p>
-            <p>
-				What if the way we measure time is hiding something relevant? Time is anchored
-				strictly to political history, becoming a blank tape of numbered days. When re-imagined,
-				time transforms from a static counter into a much more elegant state. Beginning with a
-				simple question about light, this study explores the underlying science of time
-				through the physical realities of Earth’s annual energy cycle.
-            </p>
-            <a href="https://www.rlgroff.com/helioterran.html" target="_blank">
+            <div>
+                <img src="Helioterran_Effect.png" alt="Cover of The Helioterran Effect" class="book-cover">
+                <h3>The Helioterran Effect</h3>
+                <p class="book-meta">Nonfiction · Science · Thermodynamics</p>
+                <p>
+                    What if the way we measure time is hiding something relevant? Time is anchored
+                    strictly to political history, becoming a blank tape of numbered days. When re-imagined,
+                    time transforms from a static counter into a much more elegant state. Beginning with a
+                    simple question about light, this study explores the underlying science of time
+                    through the physical realities of Earth’s annual energy cycle.
+                </p>
+            </div>
+            <a href="https://www.rlgroff.com/helioterran.html" target="_blank" rel="noopener">
                 <button>Explore Helioterran Calendar</button>
             </a>
+        </div>
+
     </div>
 </section>
 
-</section>
-
+<!-- SPEAKING & TEACHING -->
 <section id="speaking">
     <h2>Speaking &amp; Teaching</h2>
     <div class="two-column">
@@ -437,28 +592,44 @@
             </p>
         </div>
         <div class="card">
-            <h3>Topics</h3>
-            <ul>
-                <li>Leadership as stewardship in military and healthcare settings</li>
-                <li>Spiritual warfare and unseen conflict in everyday life</li>
-                <li>Faith, doubt, and vocation in a skeptical age</li>
-                <li>Healthcare ethics and responsible decision-making</li>
-                <li>Writing as witness in Christian faith and thriller genres</li>
-            </ul>
-            <p style="font-size:0.9rem;">
-                For inquiries about speaking, workshops, book discussions, or guest lectures,
-                please reach out via the contact section below.
-            </p>
+            <div>
+                <h3 style="margin-top: 0;">Topics</h3>
+                <ul>
+                    <li>Leadership as stewardship in military and healthcare settings</li>
+                    <li>Spiritual warfare and unseen conflict in everyday life</li>
+                    <li>Faith, doubt, and vocation in a skeptical age</li>
+                    <li>Healthcare ethics and responsible decision-making</li>
+                    <li>Writing as witness in Christian faith and thriller genres</li>
+                </ul>
+                <p style="font-size:0.9rem; margin-bottom: 0;">
+                    For inquiries about speaking, workshops, book discussions, or guest lectures,
+                    please reach out via the <a href="#contact" style="color: var(--accent-color);">contact section</a> below.
+                </p>
+            </div>
         </div>
     </div>
 </section>
 
+<!-- BLOG / REFLECTIONS -->
 <section id="blog">
-    <h2>Blog</h2>
+    <h2>Reflections</h2>
     <p>
-        From time to time, I share reflections on faith, leadership, and the craft of storytelling. 
-        Below are short reflections on faith, leadership, and the questions behind the books.
+        From time to time, I share short reflections on faith, leadership, and the questions behind the books.
     </p>
+
+    <div class="blog-entry" id="little-green-men">
+        <h3>Little. Green. Men.</h3>
+        <p>
+            For decades, pop culture has reduced the unknown to a punchline—cartoonish visitors from distant stars,
+            comfortably separate from the deeper architecture of our world. Yet modern UAP phenomena point toward
+            something far older, stranger, and closer to home than sci-fi tropes allow. <em>SERAPHIM</em> steps past the
+            caricature to ask what happens when hard science collides with ancient mystery beneath the polar
+            ice—not to solve the unexplained, but to explore what it reveals about who we are and what has
+            been waiting in the dark.
+        </p>
+    </div>
+
+    <hr class="blog-divider">
 
     <div class="blog-entry">
         <h3>When Silence Says More Than Answers</h3>
@@ -495,45 +666,33 @@
             Fiction should awaken imagination, not dictate doctrine, leaving room for reverence and awe.
         </p>
     </div>
-	<hr class="blog-divider">
+
+    <hr class="blog-divider">
 
     <div class="blog-entry">
         <h3>What is The Trinity</h3>
         <p>
             Before anyone debates that question, it’s worth remembering something far older and far 
-			stranger: in Genesis, water is already there before light, before land, before anything 
-			takes shape. It is the first element named, the ancient substrate over which creation moves. 
-			The Liturgy of Water begins in that mystery — not to explain it, but to explore how something 
-			so old, so fundamental, and so often overlooked can shape a father’s search, a son’s resistance, 
-			and the quiet inheritance that passes from one generation to the next.
+            stranger: in Genesis, water is already there before light, before land, before anything 
+            takes shape. It is the first element named, the ancient substrate over which creation moves. 
+            <em>The Liturgy of Water</em> begins in that mystery — not to explain it, but to explore how something 
+            so old, so fundamental, and so often overlooked can shape a father’s search, a son’s resistance, 
+            and the quiet inheritance that passes from one generation to the next.
         </p>
-	</div>
-	<hr class="blog-divider">
-	
-	<div class="blog-entry">
-        <h3>Little. Green. Men.</h3>
-        <p>
-            For decades, pop culture has reduced the unknown to a punchline—cartoonish visitors from distant stars,
-			comfortably separate from the deeper architecture of our world. Yet modern UAP phenomena point toward
-			something far older, stranger, and closer to home than sci-fi tropes allow. SERAPHIM steps past the
-			caricature to ask what happens when hard science collides with ancient mystery beneath the polar
-			ice—not to solve the unexplained, but to explore what it reveals about who we are and what has
-			been waiting in the dark.
-        </p>
-	</div>
+    </div>
 </section>
+
+<!-- NEWSLETTER -->
 <section id="newsletter">
-    <h2>Newsletter</h2>
+    <h2>Newsletter &amp; Pre-Order Alerts</h2>
     <div class="card">
         <p>
-            If you’d like occasional updates on new releases, behind-the-scenes notes, and
-            reflections that don’t make it into the books, you can join the mailing list
-            below.
+            Join the reader list for early pre-order access to <strong>SERAPHIM</strong>, behind-the-scenes 
+            expedition notes, and quiet reflections on faith and leadership that don’t make it into the books.
         </p>
 
-        <!-- FIXED + FULLY WORKING FORM -->
         <form action="https://formspree.io/f/mrebgwjq" method="POST" data-netlify="true">
-            <input type="hidden" name="_subject" value="New email list signup">
+            <input type="hidden" name="_subject" value="New email list / SERAPHIM pre-order signup">
 
             <label>
                 <strong>Email address</strong><br>
@@ -545,52 +704,32 @@
                 <input type="text" name="name" placeholder="Your name">
             </label><br><br>
 
-            <button type="submit">Join the list</button>
+            <button type="submit">Join the List</button>
         </form>
 
-        <p style="font-size:0.85rem; margin-top:8px;">
+        <p style="font-size:0.85rem; margin-top:12px; margin-bottom: 0; color: #d0c1ad;">
             (Your information is never shared. You can unsubscribe anytime.)
         </p>
     </div>
 </section>
 
+<!-- CONTACT -->
 <section id="contact">
     <h2>Contact</h2>
+    <div class="card">
+        <p>
+            For speaking engagements, podcast interviews, teaching inquiries, or reader correspondence,
+            you can reach me directly at:
+        </p>
 
-    <div class="card" 
-         style="display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap;">
+        <p><strong>Email:</strong> <a href="mailto:admin@rlgroff.com" style="color: var(--accent-color);">admin@rlgroff.com</a></p>
 
-        <!-- Left Column: Text -->
-        <div style="flex: 1; min-width: 260px;">
-            <p>
-                For speaking engagements, interviews, teaching inquiries, or reader correspondence,
-                you can reach me at:
-            </p>
-
-            <p><strong>Email:</strong> admin@rlgroff.com</p>
-
-            <p>
-                If you’re writing about one of the books, feel free to share how it intersected
-                with your own story—I’m always grateful to hear where the words landed.
-            </p>
-        </div>
-
-        <!-- Right Column: Sepia Image -->
-        <div style="flex: 1; min-width: 200px; text-align: center;">
-            <img src="rob-groff-bw.png"
-                 alt="Robert Groff author photo"
-                 style="
-                    max-width: 200px;
-                    height: auto;
-                    border-radius: 4px;
-                    filter: sepia(80%) contrast(95%) brightness(90%);
-                 ">
-        </div>
-
+        <p style="margin-bottom: 0;">
+            If you’re writing about one of the books, feel free to share how it intersected
+            with your own story—I’m always grateful to hear where the words landed.
+        </p>
     </div>
 </section>
-
-
 
 <footer>
     <p>© 2026 R.L. GROFF – All Rights Reserved</p>
