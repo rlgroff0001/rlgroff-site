@@ -1,0 +1,1239 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AnchorPoint Diving | Private Concierge SCUBA Instruction &amp; West Palm Beach Guided Dives</title>
+  <meta name="description" content="Private, unhurried 1-on-1 PADI SCUBA instruction in your pool or ours, paired with curated West Palm Beach guided dives at Breakers Reef, Ana Cecilia, and Blue Heron Bridge with Robert L. Groff." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sand: '#FAF8F5',
+            cream: '#F3EFE6',
+            wave: '#EAE4D3',
+            navy: {
+              DEFAULT: '#0B4F7A',
+              dark: '#073857',
+              light: '#146A9E',
+              pale: '#EBF4FA'
+            },
+            slateink: '#263A47',
+            muted: '#5A6D7A',
+            line: '#E2DDD1'
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #263A47;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    h1, h2, h3, .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .glass-nav {
+      background: rgba(250, 248, 245, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+    }
+
+    .card-hover {
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.28s ease;
+    }
+
+    .card-hover:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px -15px rgba(11, 79, 122, 0.14);
+      border-color: rgba(11, 79, 122, 0.28);
+    }
+
+    .photo-zoom img {
+      transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-zoom:hover img {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-navy selection:text-white">
+
+  <!-- ===================================================================== -->
+  <!-- STICKY NAVIGATION                                                     -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-line">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 h-20 flex items-center justify-between">
+      <!-- Brand Lockup -->
+      <a href="#top" class="flex items-center gap-3.5 group">
+        <svg class="w-11 h-11 shrink-0 transition-transform duration-300 group-hover:scale-105" viewBox="0 0 120 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 56C38 45 50 48 64 56C78 64 90 65 103 55L100 67C88 76 75 75 61 67C48 59 37 57 25 67L22 56Z" fill="#EAE4D3"/>
+          <path d="M27 72C42 62 53 65 66 72C79 79 90 80 100 71L97 82C86 90 75 89 63 82C51 75 40 73 29 82L27 72Z" fill="#EAE4D3"/>
+          <circle cx="60" cy="24" r="11" stroke="#0B4F7A" stroke-width="6.5"/>
+          <rect x="31" y="39" width="58" height="6.5" rx="3.25" fill="#0B4F7A"/>
+          <circle cx="31" cy="42.25" r="5" fill="#0B4F7A"/>
+          <circle cx="89" cy="42.25" r="5" fill="#0B4F7A"/>
+          <rect x="56.25" y="34" width="7.5" height="62" rx="3.5" fill="#0B4F7A"/>
+          <path d="M25 69C24 89 41 104 60 111C79 104 96 89 95 69" stroke="#0B4F7A" stroke-width="7.5" stroke-linecap="round"/>
+          <path d="M18 76L24.5 62L33 74" fill="#0B4F7A"/>
+          <path d="M102 76L95.5 62L87 74" fill="#0B4F7A"/>
+          <rect x="58.75" y="51" width="2.5" height="24" rx="1.25" fill="#FAF8F5"/>
+          <rect x="51" y="59.5" width="18" height="2.5" rx="1.25" fill="#FAF8F5"/>
+        </svg>
+        <div>
+          <span class="block text-base sm:text-lg font-bold tracking-[0.22em] text-slateink uppercase leading-none">AnchorPoint</span>
+          <span class="block text-[11px] font-semibold tracking-[0.34em] text-navy uppercase mt-1">Diving</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav Links -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slateink">
+        <a href="#concierge-difference" class="hover:text-navy transition-colors">Private Instruction</a>
+        <a href="#curriculum" class="hover:text-navy transition-colors">PADI Courses</a>
+        <a href="#west-palm-dives" class="hover:text-navy transition-colors">West Palm Guided Dives</a>
+        <a href="#instructor" class="hover:text-navy transition-colors">Your Instructor</a>
+        <a href="#field-log" class="hover:text-navy transition-colors">Field Log</a>
+      </nav>
+
+      <!-- Primary CTA -->
+      <div class="flex items-center gap-3">
+        <a href="#planner" class="inline-flex items-center gap-2 bg-navy hover:bg-navy-dark text-white text-xs sm:text-sm font-semibold px-4 sm:px-5 py-2.5 rounded-full shadow-sm transition-all">
+          <span>Plan Private Training</span>
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+          </svg>
+        </a>
+        <button id="mobile-menu-btn" class="lg:hidden p-2 rounded-lg text-slateink hover:bg-cream" aria-label="Toggle Menu">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-line bg-sand px-6 py-4 space-y-3 text-sm font-medium">
+      <a href="#concierge-difference" class="block py-1.5 text-slateink hover:text-navy">Private Pool Instruction</a>
+      <a href="#curriculum" class="block py-1.5 text-slateink hover:text-navy">PADI Courses &amp; Specialties</a>
+      <a href="#west-palm-dives" class="block py-1.5 text-slateink hover:text-navy">West Palm Beach Guided Dives</a>
+      <a href="#instructor" class="block py-1.5 text-slateink hover:text-navy">Instructor Robert L. Groff</a>
+      <a href="#field-log" class="block py-1.5 text-slateink hover:text-navy">Underwater Field Log</a>
+      <a href="#planner" class="block py-2 text-navy font-semibold">Request Concierge Training &rarr;</a>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- HERO SECTION: INSTRUCTOR-LED CONCIERGE POSITIONING                    -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative overflow-hidden pt-12 pb-20 lg:pt-20 lg:pb-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-cream border border-line text-xs font-semibold tracking-wider uppercase text-navy">
+            <span class="w-2 h-2 rounded-full bg-navy"></span>
+            <span>Satellite Beach, FL &bull; PADI Instructor #84896</span>
+          </div>
+
+          <h1 class="text-4xl sm:text-5xl lg:text-[3.55rem] font-semibold text-slateink leading-[1.08] tracking-tight">
+            Private SCUBA Instruction at Your Pace. <span class="italic text-navy font-normal">Guided Dives in West Palm’s Finest Waters.</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-muted leading-relaxed max-w-2xl">
+            Skip the crowded, bi-weekly dive shop cattle calls. Led personally by <strong class="text-slateink font-semibold">PADI Instructor Robert L. Groff</strong>, AnchorPoint Diving delivers <strong class="text-slateink font-semibold">1-on-1 concierge certification</strong> in my private pool or your own resort or residence pool—followed by unhurried open-water dives on <strong class="text-slateink font-semibold">Breakers Reef, the <em>Ana Cecilia</em> wreck, and world-famous Blue Heron Bridge</strong>.
+          </p>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap items-center gap-4 pt-1">
+            <a href="#planner" class="inline-flex items-center justify-center gap-2.5 bg-navy hover:bg-navy-dark text-white font-semibold text-sm px-7 py-4 rounded-full shadow-md transition-all">
+              <span>Schedule Private Pool Training</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </a>
+            <a href="#west-palm-dives" class="inline-flex items-center justify-center gap-2 bg-white hover:bg-cream text-slateink border border-line font-semibold text-sm px-6 py-4 rounded-full transition-colors">
+              <span>Explore West Palm Dives</span>
+            </a>
+          </div>
+
+          <!-- Key Trust Pillars -->
+          <div class="grid sm:grid-cols-3 gap-4 pt-4 border-t border-line">
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-navy">Your Pool or Mine</p>
+              <p class="text-sm text-muted mt-1">Confined-water skills taught privately in my West Palm pool or at your vacation rental.</p>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-navy">Zero Crowd Pressure</p>
+              <p class="text-sm text-muted mt-1">Paced 100% to your comfort—never rushed alongside 8–10 strangers.</p>
+            </div>
+            <div>
+              <p class="text-xs font-bold uppercase tracking-wider text-navy">Iconic Local Sites</p>
+              <p class="text-sm text-muted mt-1">Guided dives at Breakers Reef, local wrecks, and Top-10 ranked Blue Heron Bridge.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Visual Card: Instructor Robert L. Groff -->
+        <div class="lg:col-span-5">
+          <div class="relative rounded-3xl overflow-hidden bg-white p-3.5 shadow-xl border border-line">
+            <div class="relative aspect-[4/4.6] rounded-2xl overflow-hidden bg-navy-dark">
+              <img
+                src="G0011376.jpg"
+                onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1100&q=85';"
+                alt="Robert L. Groff, PADI SCUBA Instructor #84896, geared up aboard a West Palm Beach dive charter"
+                class="w-full h-full object-cover object-top"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/90 via-navy-dark/20 to-transparent"></div>
+
+              <!-- Floating Emblem Badge -->
+              <div class="absolute top-4 right-4 bg-sand/95 backdrop-blur-sm px-3.5 py-2 rounded-2xl border border-line shadow-sm flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-navy"></span>
+                <span class="text-xs font-bold tracking-wider uppercase text-slateink">1-on-1 Concierge PADI</span>
+              </div>
+
+              <!-- Bottom Overlay Caption -->
+              <div class="absolute bottom-5 left-5 right-5 text-white">
+                <p class="text-xs uppercase tracking-[0.2em] text-wave font-semibold">Meet Your Instructor</p>
+                <p class="font-editorial text-2xl sm:text-3xl font-semibold leading-snug mt-1">
+                  Robert L. Groff — Private PADI Instruction &amp; Guiding
+                </p>
+                <div class="mt-3 pt-3 border-t border-white/20 flex items-center justify-between text-xs text-white/90">
+                  <span>PADI SCUBA Instructor #84896</span>
+                  <span class="font-semibold text-wave">EFR &amp; O₂ Trainer</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- THE CONCIERGE DIFFERENCE: PRIVATE POOL VS. RETAIL DIVE SHOPS          -->
+  <!-- ===================================================================== -->
+  <section id="concierge-difference" class="py-20 bg-cream/70 border-y border-line">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.24em] text-navy">Why Concierge Instruction Matters</p>
+        <h2 class="text-3xl sm:text-5xl font-semibold text-slateink mt-2 leading-tight">
+          Built Around Your Comfort, <span class="italic font-normal text-navy">Not a Retail Shop’s Bi-Weekly Quota.</span>
+        </h2>
+        <p class="text-base text-muted mt-4 leading-relaxed">
+          Large dive centers group 8 to 10 students into a single weekend class, pushing everyone through pool drills on a strict clock so they can turn over the next group two weeks later. AnchorPoint Diving eliminates the assembly line completely.
+        </p>
+      </div>
+
+      <!-- Side-by-Side Comparison Cards -->
+      <div class="grid lg:grid-cols-2 gap-8 mt-12">
+        <!-- AnchorPoint Private Concierge -->
+        <div class="rounded-3xl bg-white border-2 border-navy p-7 sm:p-9 shadow-lg relative">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-navy text-white text-xs font-semibold uppercase tracking-wider">
+            The AnchorPoint Standard
+          </div>
+          <h3 class="text-2xl sm:text-3xl font-semibold text-slateink mt-4">
+            Private Concierge Pool &amp; Ocean Training
+          </h3>
+          <p class="text-sm text-muted mt-2">
+            Designed for vacationers, couples, families, and busy professionals who value calm, unhurried mastery.
+          </p>
+
+          <ul class="mt-6 space-y-4 text-sm text-slateink">
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-navy-pale text-navy flex items-center justify-center shrink-0 mt-0.5 font-bold">&#10003;</span>
+              <div>
+                <strong class="font-semibold">My Private Pool or Your Own:</strong> Complete confined-water pool sessions in my quiet West Palm Beach pool—or let me bring full gear directly to your private residence, condo, or resort pool.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-navy-pale text-navy flex items-center justify-center shrink-0 mt-0.5 font-bold">&#10003;</span>
+              <div>
+                <strong class="font-semibold">100% Paced to the Learner:</strong> Need extra time hovering neutrally or clearing your mask calmly? We take all the time you want—no group waiting on the pool steps.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-navy-pale text-navy flex items-center justify-center shrink-0 mt-0.5 font-bold">&#10003;</span>
+              <div>
+                <strong class="font-semibold">1-on-1 or Private Family/Couple Sessions:</strong> Your instructor’s undivided attention is on you from your first breath underwater through your final certification dive.
+              </div>
+            </li>
+            <li class="flex items-start gap-3">
+              <span class="w-6 h-6 rounded-full bg-navy-pale text-navy flex items-center justify-center shrink-0 mt-0.5 font-bold">&#10003;</span>
+              <div>
+                <strong class="font-semibold">Flexible Vacation Scheduling:</strong> Morning, afternoon, or split-day sessions tailored around your South Florida itinerary rather than a rigid bi-weekly calendar.
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Traditional High-Volume Dive Shop -->
+        <div class="rounded-3xl bg-sand border border-line p-7 sm:p-9 flex flex-col justify-between">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-wave text-slateink text-xs font-semibold uppercase tracking-wider">
+              Traditional Big-Box Dive Shops
+            </div>
+            <h3 class="text-2xl sm:text-3xl font-semibold text-slateink mt-4">
+              High-Volume Bi-Weekly Group Classes
+            </h3>
+            <p class="text-sm text-muted mt-2">
+              What happens when instruction is treated as a high-turnover retail add-on.
+            </p>
+
+            <ul class="mt-6 space-y-4 text-sm text-muted">
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-cream border border-line text-muted flex items-center justify-center shrink-0 mt-0.5 font-bold">&times;</span>
+                <div>
+                  <strong class="text-slateink font-semibold">8 to 10 Strangers in One Pool:</strong> Crowded lanes, kicked fins, and long waits while each student takes a turn performing skills.
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-cream border border-line text-muted flex items-center justify-center shrink-0 mt-0.5 font-bold">&times;</span>
+                <div>
+                  <strong class="text-slateink font-semibold">Rigid Bi-Weekly Schedules:</strong> If you miss a preset weekend block or feel rushed, you wait two more weeks for the next class cycle.
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-cream border border-line text-muted flex items-center justify-center shrink-0 mt-0.5 font-bold">&times;</span>
+                <div>
+                  <strong class="text-slateink font-semibold">Lowest-Common-Denominator Pacing:</strong> Instructors must keep the entire group moving on a strict clock regardless of individual anxiety or questions.
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <span class="w-6 h-6 rounded-full bg-cream border border-line text-muted flex items-center justify-center shrink-0 mt-0.5 font-bold">&times;</span>
+                <div>
+                  <strong class="text-slateink font-semibold">Cattle-Boat Checkouts:</strong> Crowded open-water boats where newly certified divers easily lose sight of staff.
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <div class="mt-8 pt-6 border-t border-line flex items-center justify-between gap-4">
+            <p class="text-xs text-muted">Ready to learn without the crowd?</p>
+            <a href="#planner" class="text-sm font-semibold text-navy hover:text-navy-dark underline underline-offset-4">
+              Book a Private Session &rarr;
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-Step Private Certification Pathway -->
+      <div class="grid md:grid-cols-3 gap-6 mt-10">
+        <div class="rounded-2xl bg-white border border-line p-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-navy">Step 01 &bull; Knowledge</span>
+          <h4 class="font-editorial text-2xl font-semibold text-slateink mt-1">PADI eLearning at Home</h4>
+          <p class="text-sm text-muted mt-2 leading-relaxed">
+            Complete the interactive PADI theory on your tablet or laptop before arriving in Florida so 100% of your vacation is spent in the water.
+          </p>
+        </div>
+        <div class="rounded-2xl bg-white border border-line p-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-navy">Step 02 &bull; Confined Water</span>
+          <h4 class="font-editorial text-2xl font-semibold text-slateink mt-1">Private Pool Mastery</h4>
+          <p class="text-sm text-muted mt-2 leading-relaxed">
+            Meet at my private West Palm Beach pool—or I bring tanks, weights, and sanitized gear directly to your resort or vacation home pool.
+          </p>
+        </div>
+        <div class="rounded-2xl bg-white border border-line p-6">
+          <span class="text-xs font-bold uppercase tracking-widest text-navy">Step 03 &bull; Open Water</span>
+          <h4 class="font-editorial text-2xl font-semibold text-slateink mt-1">West Palm Reef &amp; Bridge Dives</h4>
+          <p class="text-sm text-muted mt-2 leading-relaxed">
+            Apply your skills in warm Atlantic waters at Blue Heron Bridge and Breakers Reef with Robert right beside you on every dive.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PADI CURRICULUM: CORE COURSES & SPECIALTY CERTIFICATIONS              -->
+  <!-- ===================================================================== -->
+  <section id="curriculum" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-2xl">
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-navy">PADI Agency Training Curriculum</p>
+          <h2 class="text-3xl sm:text-5xl font-semibold text-slateink mt-2 leading-tight">
+            Private Courses &amp; <span class="italic font-normal text-navy">Specialty Certifications</span>
+          </h2>
+          <p class="text-base text-muted mt-3 leading-relaxed">
+            From your very first breath underwater in Discover SCUBA to Divemaster mentorship and 11 PADI specialties—every course is delivered privately under the global PADI training standard.
+          </p>
+        </div>
+        <div class="text-xs font-semibold text-navy bg-navy-pale border border-navy/20 px-4 py-2.5 rounded-full self-start lg:self-end">
+          Click any course below to pre-fill your private inquiry
+        </div>
+      </div>
+
+      <!-- 5 Core PADI Courses -->
+      <div class="mt-12">
+        <h3 class="text-2xl font-semibold text-slateink mb-5 flex items-center gap-3">
+          <span>Core PADI Certification Pathway</span>
+          <span class="h-px flex-1 bg-line"></span>
+        </h3>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Discover SCUBA -->
+          <div class="rounded-2xl bg-white border border-line p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy">
+                <span>No Experience Needed</span>
+                <span>Half-Day Concierge</span>
+              </div>
+              <h4 class="font-editorial text-2xl font-semibold text-slateink mt-2">Discover SCUBA Diving</h4>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Try scuba diving in the calm comfort of a private pool before deciding on full certification, with an optional guided shallow reef or Blue Heron Bridge ocean experience.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="selectCourse('Discover SCUBA Diving')"
+              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-cream hover:bg-navy hover:text-white text-slateink text-xs font-semibold transition-colors text-center"
+            >
+              Inquire About Discover SCUBA &rarr;
+            </button>
+          </div>
+
+          <!-- Open Water Diver -->
+          <div class="rounded-2xl bg-white border-2 border-navy/40 p-6 card-hover flex flex-col justify-between relative">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy">
+                <span>Most Popular</span>
+                <span>Private Pool + 4 Dives</span>
+              </div>
+              <h4 class="font-editorial text-2xl font-semibold text-slateink mt-2">PADI Open Water Diver</h4>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Earn your lifetime worldwide scuba certification at your own pace. Confined-water training in your pool or mine, followed by four open-water checkout dives in West Palm Beach.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="selectCourse('PADI Open Water Diver')"
+              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-navy hover:bg-navy-dark text-white text-xs font-semibold transition-colors text-center"
+            >
+              Start Open Water Certification &rarr;
+            </button>
+          </div>
+
+          <!-- Advanced Open Water -->
+          <div class="rounded-2xl bg-white border border-line p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy">
+                <span>Next Level</span>
+                <span>5 Adventure Dives</span>
+              </div>
+              <h4 class="font-editorial text-2xl font-semibold text-slateink mt-2">Advanced Open Water</h4>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Expand your depth range to 100 ft and refine underwater navigation, peak buoyancy, drift diving, and wreck exploration on West Palm’s premier sites.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="selectCourse('Advanced Open Water')"
+              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-cream hover:bg-navy hover:text-white text-slateink text-xs font-semibold transition-colors text-center"
+            >
+              Inquire About Advanced OW &rarr;
+            </button>
+          </div>
+
+          <!-- Rescue Diver -->
+          <div class="rounded-2xl bg-white border border-line p-6 card-hover flex flex-col justify-between">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy">
+                <span>Confidence &amp; Leadership</span>
+                <span>EFR Integrated</span>
+              </div>
+              <h4 class="font-editorial text-2xl font-semibold text-slateink mt-2">PADI Rescue Diver</h4>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Learn to prevent and manage dive emergencies with confidence—taught by an active Emergency First Responder &amp; Emergency Oxygen Instructor/Trainer.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="selectCourse('PADI Rescue Diver')"
+              class="mt-6 w-full py-2.5 px-4 rounded-xl bg-cream hover:bg-navy hover:text-white text-slateink text-xs font-semibold transition-colors text-center"
+            >
+              Inquire About Rescue Diver &rarr;
+            </button>
+          </div>
+
+          <!-- Divemaster -->
+          <div class="rounded-2xl bg-white border border-line p-6 card-hover flex flex-col justify-between md:col-span-2 lg:col-span-2">
+            <div>
+              <div class="flex items-center justify-between text-xs font-bold uppercase tracking-wider text-navy">
+                <span>Pro-Level Mentorship</span>
+                <span>1-on-1 Apprenticeship</span>
+              </div>
+              <h4 class="font-editorial text-2xl font-semibold text-slateink mt-2">PADI Divemaster</h4>
+              <p class="text-sm text-muted mt-2 leading-relaxed">
+                Take your first step into professional recreational diving through direct mentorship with Robert L. Groff—mastering dive planning, briefing, rescue-level watermanship, and real-world concierge guiding.
+              </p>
+            </div>
+            <button
+              type="button"
+              onclick="selectCourse('PADI Divemaster')"
+              class="mt-6 sm:w-auto self-start py-2.5 px-6 rounded-xl bg-cream hover:bg-navy hover:text-white text-slateink text-xs font-semibold transition-colors"
+            >
+              Inquire About Divemaster Mentorship &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 11 PADI Specialty Certifications -->
+      <div class="mt-14 rounded-3xl bg-cream/80 border border-line p-7 sm:p-9">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-6 border-b border-line">
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-semibold text-slateink">11 PADI Specialty Certifications Offered</h3>
+            <p class="text-sm text-muted mt-1">
+              Pair any specialty with your West Palm Beach vacation dives or combine specialties toward your PADI Master Scuba Diver rating.
+            </p>
+          </div>
+          <span class="text-xs font-bold uppercase tracking-wider text-navy">Select to Add to Inquiry</span>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-3.5 mt-6">
+          <button type="button" onclick="selectCourse('Specialty: Enriched Air / Nitrox Diver')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Enriched Air / Nitrox Diver</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Extend bottom time on West Palm reefs &amp; wrecks</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Peak Performance Buoyancy Diver')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Peak Performance Buoyancy Diver</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Effortless hover &amp; trim over delicate coral</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Boat Diver')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Boat Diver</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Drift entries, surface signaling &amp; charter etiquette</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Night Diver')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Night Diver</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Experience nocturnal marine life after sunset</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Underwater Navigation')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Underwater Navigation</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Compass precision &amp; natural reef landmarks</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Fish Identification')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Fish Identification</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Spot rare critters at Blue Heron Bridge</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Coral Reef Conservation')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Coral Reef Conservation</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Understand &amp; protect Florida’s reef ecosystem</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Dive Against Debris')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Dive Against Debris</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Citizen-science marine cleanup &amp; survey</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Project AWARE')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Project AWARE</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Ocean stewardship &amp; sustainable diving habits</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Emergency First Responder (EFR)')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Emergency First Responder</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Primary &amp; secondary CPR/AED care certification</span>
+          </button>
+
+          <button type="button" onclick="selectCourse('Specialty: Emergency Oxygen Provider')" class="text-left p-4 rounded-xl bg-white hover:bg-navy hover:text-white border border-line transition-colors group">
+            <span class="block text-sm font-semibold">Emergency Oxygen Provider</span>
+            <span class="block text-xs text-muted group-hover:text-wave mt-0.5">Recognize dive illnesses &amp; administer O₂</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- EXCLUSIVELY WEST PALM BEACH GUIDED DIVES                              -->
+  <!-- ===================================================================== -->
+  <section id="west-palm-dives" class="py-20 lg:py-28 bg-navy-dark text-white">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="max-w-3xl">
+        <p class="text-xs font-bold uppercase tracking-[0.24em] text-wave">Curated West Palm Beach Guided Dives</p>
+        <h2 class="text-3xl sm:text-5xl font-semibold mt-2 leading-tight">
+          Two Signature West Palm Destinations. <span class="italic font-normal text-wave">Privately Guided.</span>
+        </h2>
+        <p class="text-base text-white/80 mt-4 leading-relaxed">
+          Whether you are completing your open-water checkout dives or visiting West Palm Beach as a certified diver, I guide private tours exclusively at our two premier local underwater landmarks.
+        </p>
+      </div>
+
+      <!-- Two Featured West Palm Dive Cards -->
+      <div class="grid lg:grid-cols-2 gap-8 mt-12">
+        <!-- Card 1: Breakers Reef & Wreck Corridor (Ana Cecilia, et al.) -->
+        <div class="rounded-3xl overflow-hidden bg-white text-slateink shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 sm:h-72 overflow-hidden photo-zoom">
+              <img
+                src="G0011381.png"
+                alt="Breakers Reef clear blue West Palm Beach water"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 left-4 bg-navy text-white text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                Gulf Stream Drift &amp; Wrecks
+              </div>
+              <div class="absolute bottom-4 left-5 right-5 text-white">
+                <p class="text-xs uppercase tracking-widest text-wave font-semibold">45 – 85 FT &bull; Boat Charter</p>
+                <h3 class="font-editorial text-3xl font-semibold mt-0.5">Breakers Reef &amp; The West Palm Wreck Corridor</h3>
+              </div>
+            </div>
+
+            <div class="p-7 sm:p-8 space-y-4">
+              <p class="text-sm text-muted leading-relaxed">
+                Fed by the warm, crystal-clear Gulf Stream just minutes off Palm Beach Inlet, <strong class="text-slateink font-semibold">Breakers Reef</strong> features sweeping coral ledges alive with sea turtles, reef sharks, goliath groupers, and dense schools of tropical fish.
+              </p>
+              <p class="text-sm text-muted leading-relaxed">
+                For wreck enthusiasts and Advanced/Nitrox divers, we explore the <strong class="text-slateink font-semibold"><em>Ana Cecilia</em></strong>—a dramatic 170-foot coastal freighter resting upright in the sand—alongside neighboring artificial reef wrecks teeming with schooling spadefish and barracuda.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3 pt-2 text-xs">
+                <div class="p-3 rounded-xl bg-cream border border-line">
+                  <span class="block font-bold text-navy uppercase">Signature Wrecks</span>
+                  <span class="text-slateink mt-0.5 block"><em>Ana Cecilia</em> &amp; Corridor Reefs</span>
+                </div>
+                <div class="p-3 rounded-xl bg-cream border border-line">
+                  <span class="block font-bold text-navy uppercase">Ideal For</span>
+                  <span class="text-slateink mt-0.5 block">Open Water, Advanced &amp; Nitrox</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-7 sm:px-8 pb-7">
+            <button
+              type="button"
+              onclick="selectDive('Breakers Reef & Wrecks (Ana Cecilia, et al.)')"
+              class="w-full py-3.5 px-5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-semibold transition-colors"
+            >
+              Request Breakers Reef / Wreck Dive &rarr;
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2: Blue Heron Bridge -->
+        <div class="rounded-3xl overflow-hidden bg-white text-slateink shadow-2xl flex flex-col justify-between">
+          <div>
+            <div class="relative h-64 sm:h-72 overflow-hidden photo-zoom">
+              <img
+                src="G0011382.png"
+                alt="Vibrant sea horse at Blue Heron Bridge"
+                class="w-full h-full object-cover"
+              />
+              <div class="absolute inset-0 bg-gradient-to-t from-navy-dark/80 via-transparent to-transparent"></div>
+              <div class="absolute top-4 left-4 bg-wave text-slateink text-xs font-bold uppercase tracking-wider px-3.5 py-1.5 rounded-full">
+                Top 10 Dive Site in the U.S.
+              </div>
+              <div class="absolute bottom-4 left-5 right-5 text-white">
+                <p class="text-xs uppercase tracking-widest text-wave font-semibold">10 – 22 FT &bull; Slack High Tide</p>
+                <h3 class="font-editorial text-3xl font-semibold mt-0.5">World-Famous Blue Heron Bridge</h3>
+              </div>
+            </div>
+
+            <div class="p-7 sm:p-8 space-y-4">
+              <p class="text-sm text-muted leading-relaxed">
+                Consistently ranked among the <strong class="text-slateink font-semibold">Top 10 dive sites in the United States</strong>, Riviera Beach’s <strong class="text-slateink font-semibold">Blue Heron Bridge</strong> is a calm, shallow shore dive offering unmatched biodiversity without the motion of a boat.
+              </p>
+              <p class="text-sm text-muted leading-relaxed">
+                Timed precisely to slack high tide for peak visibility, every dive reveals a treasure hunt of flying gurnards (batfish), Caribbean reef squid, octopuses, seahorses, spotted eagle rays, and green sea turtles cruising the snorkel trail and bridge pilings.
+              </p>
+
+              <div class="grid grid-cols-2 gap-3 pt-2 text-xs">
+                <div class="p-3 rounded-xl bg-cream border border-line">
+                  <span class="block font-bold text-navy uppercase">Dive Format</span>
+                  <span class="text-slateink mt-0.5 block">Calm Slack-Tide Shore Dive</span>
+                </div>
+                <div class="p-3 rounded-xl bg-cream border border-line">
+                  <span class="block font-bold text-navy uppercase">Ideal For</span>
+                  <span class="text-slateink mt-0.5 block">All Levels, Checkouts &amp; Macro</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="px-7 sm:px-8 pb-7">
+            <button
+              type="button"
+              onclick="selectDive('Blue Heron Bridge (Top-10 US Shore Dive)')"
+              class="w-full py-3.5 px-5 rounded-full bg-navy hover:bg-navy-dark text-white text-sm font-semibold transition-colors"
+            >
+              Request Blue Heron Bridge Tour &rarr;
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Concierge Dive Valet Strip -->
+      <div class="mt-12 rounded-2xl bg-white/10 border border-white/15 p-6 sm:p-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-wave">01. Slack-Tide Precision</p>
+          <p class="text-sm text-white/85 mt-1.5">Blue Heron Bridge dives are scheduled to the exact minute of slack high tide for maximum clarity and gentle water.</p>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-wave">02. Full Gear Logistics</p>
+          <p class="text-sm text-white/85 mt-1.5">Need rental tanks, weights, or full scuba kits? Everything is pre-checked, fitted, and waiting on site.</p>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-wave">03. Critter-Spotting Guide</p>
+          <p class="text-sm text-white/85 mt-1.5">Benefit from local knowledge of where octopuses, batfish, and turtles hide along the pilings and reef ledges.</p>
+        </div>
+        <div>
+          <p class="text-xs font-bold uppercase tracking-wider text-wave">04. Safety-First Margin</p>
+          <p class="text-sm text-white/85 mt-1.5">Every dive is led by an EFR &amp; Emergency Oxygen Instructor/Trainer carrying dedicated surface signaling and safety gear.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- INSTRUCTOR CREDENTIALS: ROBERT L. GROFF                               -->
+  <!-- ===================================================================== -->
+  <section id="instructor" class="py-20 lg:py-24 bg-cream/60 border-b border-line">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="rounded-3xl bg-white border border-line p-8 sm:p-12 shadow-sm grid lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-7 space-y-5">
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-navy">Your Concierge PADI Instructor</p>
+          <h2 class="text-3xl sm:text-5xl font-semibold text-slateink leading-tight">
+            Robert L. Groff
+          </h2>
+          <p class="text-base text-muted leading-relaxed">
+            AnchorPoint Diving was founded on a simple conviction: learning to scuba dive—and exploring West Palm Beach’s reefs—should feel calm, personal, and deeply attentive to safety. Whether you are taking your first breath in a private pool or logging your fiftieth drift dive off Palm Beach Inlet, you work directly with Robert from start to finish.
+          </p>
+
+          <div class="grid sm:grid-cols-3 gap-3.5 pt-2">
+            <div class="p-4 rounded-2xl bg-sand border border-line">
+              <span class="block text-xs font-bold uppercase tracking-wider text-navy">PADI Credential</span>
+              <span class="block text-sm font-semibold text-slateink mt-1">SCUBA Instructor #84896</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-sand border border-line">
+              <span class="block text-xs font-bold uppercase tracking-wider text-navy">Emergency Care</span>
+              <span class="block text-sm font-semibold text-slateink mt-1">EFR Instructor / Trainer</span>
+            </div>
+            <div class="p-4 rounded-2xl bg-sand border border-line">
+              <span class="block text-xs font-bold uppercase tracking-wider text-navy">Dive Safety</span>
+              <span class="block text-sm font-semibold text-slateink mt-1">Emergency O₂ Instructor / Trainer</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-navy-pale border border-navy/20 p-6 sm:p-8 space-y-4">
+            <h3 class="font-editorial text-2xl font-semibold text-slateink">What to Expect When We Train Together</h3>
+            <ul class="space-y-3 text-sm text-slateink">
+              <li class="flex items-start gap-2.5">
+                <span class="text-navy font-bold">&bull;</span>
+                <span>Direct pre-trip consultation to review comfort level, pool options, and gear sizing.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-navy font-bold">&bull;</span>
+                <span>Patient, step-by-step skill coaching—ideal for nervous beginners, kids, couples, and returning divers needing a refresher.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-navy font-bold">&bull;</span>
+                <span>Local West Palm Beach tide, current, and visibility planning handled for you.</span>
+              </li>
+            </ul>
+            <div class="pt-2">
+              <a href="#planner" class="inline-flex items-center gap-2 text-sm font-semibold text-navy hover:text-navy-dark">
+                <span>Message Robert Directly</span>
+                <span>&rarr;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- UNDERWATER FIELD LOG GALLERY                                          -->
+  <!-- ===================================================================== -->
+  <section id="field-log" class="py-20 lg:py-28">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="max-w-2xl">
+        <p class="text-xs font-bold uppercase tracking-[0.24em] text-navy">Underwater Field Log</p>
+        <h2 class="text-3xl sm:text-5xl font-semibold text-slateink mt-2 leading-tight">
+          Encounters Beneath <span class="italic font-normal text-navy">West Palm Waters</span>
+        </h2>
+        <p class="text-base text-muted mt-3">
+          From macro critters under Blue Heron Bridge to sea turtles and artificial wrecks along Breakers Reef. Click any image to inspect full-screen.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 mt-10">
+        <!-- Photo 1 -->
+        <button
+          type="button"
+          onclick="openLightbox('G0011379.png', 'Green Sea Turtle Over Coral Reef', 'Common year-round residents along Breakers Reef and the Blue Heron Bridge snorkel trail.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="G0011379.png" alt="Green Sea Turtle Over Coral Reef" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">Breakers Reef &amp; Bridge</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Green Sea Turtle Over Reef</h3>
+          </div>
+        </button>
+
+        <!-- Photo 2 -->
+        <button
+          type="button"
+          onclick="openLightbox('G0011384.jpeg', 'West Palm Beach Wreck Corridor', 'Coral-encrusted wreck structures like the Ana Cecilia attract dense schools of reef fish and goliath groupers.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="G0011384.jpeg" alt="West Palm Beach Wreck Corridor" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">Ana Cecilia &amp; Corridor</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Artificial Reef Wreck Structure</h3>
+          </div>
+        </button>
+
+        <!-- Photo 3 -->
+        <button
+          type="button"
+          onclick="openLightbox('G0011385.png', 'Blue Heron Bridge Reef Life', 'Slack high tide brings crystal-clear water and vibrant marine life right beneath the bridge pilings.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="G0011385.png" alt="Blue Heron Bridge Reef Life" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">Blue Heron Bridge</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Slack-Tide Reef Biodiversity</h3>
+          </div>
+        </button>
+
+        <!-- Photo 4 -->
+        <button
+          type="button"
+          onclick="openLightbox('G0011383.png', 'Healthy Florida Coral Gardens', 'Practicing Peak Performance Buoyancy keeps divers effortlessly hovering above delicate sponges and corals.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="G0011383.png" alt="Healthy Florida Coral Gardens" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">Coral Reef Conservation</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Vibrant Sponge &amp; Coral Ledges</h3>
+          </div>
+        </button>
+
+        <!-- Photo 5 -->
+        <button
+          type="button"
+          onclick="openLightbox('https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1400&q=90', 'Schooling Pelagics in the Gulf Stream', 'Warm Gulf Stream currents off West Palm Beach bring crystal visibility and schooling fish overhead.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80" alt="Schooling Pelagics in the Gulf Stream" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">Gulf Stream Drift</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Crystal Atlantic Blue Water</h3>
+          </div>
+        </button>
+
+        <!-- Photo 6 -->
+        <button
+          type="button"
+          onclick="openLightbox('https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=1400&q=90', 'Evening & Night Dive Transitions', 'Discover how West Palm reefs transform after dusk with our PADI Night Diver specialty.')"
+          class="group text-left rounded-2xl overflow-hidden bg-white border border-line card-hover photo-zoom"
+        >
+          <div class="aspect-[4/3] overflow-hidden">
+            <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?auto=format&fit=crop&w=800&q=80" alt="Evening & Night Dive Transitions" class="w-full h-full object-cover" />
+          </div>
+          <div class="p-4">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-navy">PADI Night Diver</span>
+            <h3 class="font-editorial text-xl font-semibold text-slateink mt-0.5">Nocturnal Reef Encounters</h3>
+          </div>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- CONCIERGE INQUIRY PLANNER (DELIVERS TO anchorpointdiving1@gmail.com)  -->
+  <!-- ===================================================================== -->
+  <section id="planner" class="py-20 lg:py-28 bg-cream/80 border-t border-line">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8">
+      <div class="grid lg:grid-cols-12 gap-10 items-start">
+        <!-- Left Context & Direct Contact -->
+        <div class="lg:col-span-5 space-y-6">
+          <p class="text-xs font-bold uppercase tracking-[0.24em] text-navy">Concierge Trip &amp; Training Planner</p>
+          <h2 class="text-3xl sm:text-5xl font-semibold text-slateink leading-tight">
+            Design Your Private <span class="italic font-normal text-navy">West Palm Experience</span>
+          </h2>
+          <p class="text-sm sm:text-base text-muted leading-relaxed">
+            Tell me whether you are looking for private pool certification (at my pool or yours), a PADI specialty, or guided dives at Breakers Reef, the <em>Ana Cecilia</em>, or Blue Heron Bridge. Your request goes directly to my inbox.
+          </p>
+
+          <div class="rounded-2xl bg-white border border-line p-6 space-y-4">
+            <div>
+              <span class="block text-xs font-bold uppercase tracking-wider text-navy">Direct Concierge Inbox</span>
+              <a href="mailto:anchorpointdiving1@gmail.com" class="text-base font-semibold text-slateink hover:text-navy underline underline-offset-4 mt-1 inline-block">
+                anchorpointdiving1@gmail.com
+              </a>
+            </div>
+            <div class="pt-3 border-t border-line">
+              <span class="block text-xs font-bold uppercase tracking-wider text-navy">Training &amp; Dive Territory</span>
+              <p class="text-sm text-muted mt-1">
+                West Palm Beach &amp; Riviera Beach, FL &bull; Private Pool Sessions, Breakers Reef, West Palm Wrecks &amp; Blue Heron Bridge.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Interactive Form -->
+        <div class="lg:col-span-7">
+          <form id="concierge-form" class="rounded-3xl bg-white border border-line p-7 sm:p-10 shadow-lg space-y-6">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="guest-name" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Full Name *</label>
+                <input
+                  type="text"
+                  id="guest-name"
+                  name="name"
+                  required
+                  placeholder="e.g., Jordan Miller"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="guest-email" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Email Address *</label>
+                <input
+                  type="email"
+                  id="guest-email"
+                  name="email"
+                  required
+                  placeholder="you@example.com"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                />
+              </div>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="guest-phone" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Phone / Text (Optional)</label>
+                <input
+                  type="tel"
+                  id="guest-phone"
+                  name="phone"
+                  placeholder="(561) 555-0192"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                />
+              </div>
+
+              <div>
+                <label for="party-size" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Divers / Learners in Party</label>
+                <select
+                  id="party-size"
+                  name="party_size"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                >
+                  <option value="1 Diver (Private 1-on-1)">1 Diver (Private 1-on-1)</option>
+                  <option value="2 Divers (Couple / Dive Buddies)">2 Divers (Couple / Dive Buddies)</option>
+                  <option value="3-4 Divers (Private Family / Small Group)">3–4 Divers (Private Family / Small Group)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="course-select" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">PADI Instruction or Certification Interest</label>
+              <select
+                id="course-select"
+                name="padi_course"
+                class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+              >
+                <option value="PADI Open Water Diver">PADI Open Water Diver (Full Certification)</option>
+                <option value="Discover SCUBA Diving">Discover SCUBA Diving (First-Time Pool/Ocean Intro)</option>
+                <option value="Advanced Open Water">Advanced Open Water Diver</option>
+                <option value="PADI Rescue Diver">PADI Rescue Diver</option>
+                <option value="PADI Divemaster">PADI Divemaster Mentorship</option>
+                <option value="Specialty: Enriched Air / Nitrox Diver">Specialty: Enriched Air / Nitrox Diver</option>
+                <option value="Specialty: Peak Performance Buoyancy Diver">Specialty: Peak Performance Buoyancy Diver</option>
+                <option value="Specialty: Boat Diver">Specialty: Boat Diver</option>
+                <option value="Specialty: Night Diver">Specialty: Night Diver</option>
+                <option value="Specialty: Underwater Navigation">Specialty: Underwater Navigation</option>
+                <option value="Specialty: Fish Identification">Specialty: Fish Identification</option>
+                <option value="Specialty: Coral Reef Conservation">Specialty: Coral Reef Conservation</option>
+                <option value="Specialty: Dive Against Debris">Specialty: Dive Against Debris</option>
+                <option value="Specialty: Project AWARE">Specialty: Project AWARE</option>
+                <option value="Specialty: Emergency First Responder (EFR)">Specialty: Emergency First Responder (EFR)</option>
+                <option value="Specialty: Emergency Oxygen Provider">Specialty: Emergency Oxygen Provider</option>
+                <option value="Already Certified — Guided Dives Only">Already Certified — Guided Dives Only</option>
+              </select>
+            </div>
+
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div>
+                <label for="pool-preference" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Private Pool Preference</label>
+                <select
+                  id="pool-preference"
+                  name="pool_preference"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                >
+                  <option value="Instructor's Private West Palm Pool">Instructor’s Private West Palm Pool</option>
+                  <option value="My Own Home / Condo / Resort Pool">My Own Home / Condo / Resort Pool</option>
+                  <option value="Flexible — Either Pool Works">Flexible — Either Pool Works</option>
+                  <option value="No Pool Needed (Guided Ocean Dives)">No Pool Needed (Guided Ocean Dives)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="dive-site-select" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">West Palm Guided Dive Focus</label>
+                <select
+                  id="dive-site-select"
+                  name="west_palm_dive"
+                  class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+                >
+                  <option value="Both Blue Heron Bridge & Breakers Reef">Both Blue Heron Bridge &amp; Breakers Reef</option>
+                  <option value="Blue Heron Bridge (Top-10 US Shore Dive)">Blue Heron Bridge (Top-10 US Shore Dive)</option>
+                  <option value="Breakers Reef & Wrecks (Ana Cecilia, et al.)">Breakers Reef &amp; Wrecks (Ana Cecilia, et al.)</option>
+                  <option value="Pool Session Only (Discover SCUBA / Refresher)">Pool Session Only (Discover SCUBA / Refresher)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label for="target-dates" class="block text-xs font-bold uppercase tracking-wider text-slateink mb-2">Target Dates &amp; Notes</label>
+              <textarea
+                id="target-dates"
+                name="notes"
+                rows="3"
+                placeholder="Share your West Palm Beach vacation dates, experience level, or any questions about private pool training..."
+                class="w-full rounded-xl border border-line bg-sand px-4 py-3 text-sm text-slateink focus:border-navy focus:outline-none"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              id="submit-btn"
+              class="w-full py-4 px-6 rounded-full bg-navy hover:bg-navy-dark text-white font-semibold text-sm shadow-md transition-all flex items-center justify-center gap-2"
+            >
+              <span>Send Concierge Request to Robert</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+              </svg>
+            </button>
+
+            <!-- Status / Confirmation Banner -->
+            <div id="form-feedback" class="hidden rounded-2xl p-5 text-sm"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- FOOTER                                                                -->
+  <!-- ===================================================================== -->
+  <footer class="bg-sand border-t border-line py-12">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
+      <div class="flex items-center gap-3.5">
+        <svg class="w-10 h-10 shrink-0" viewBox="0 0 120 130" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M22 56C38 45 50 48 64 56C78 64 90 65 103 55L100 67C88 76 75 75 61 67C48 59 37 57 25 67L22 56Z" fill="#EAE4D3"/>
+          <path d="M27 72C42 62 53 65 66 72C79 79 90 80 100 71L97 82C86 90 75 89 63 82C51 75 40 73 29 82L27 72Z" fill="#EAE4D3"/>
+          <circle cx="60" cy="24" r="11" stroke="#0B4F7A" stroke-width="6.5"/>
+          <rect x="31" y="39" width="58" height="6.5" rx="3.25" fill="#0B4F7A"/>
+          <circle cx="31" cy="42.25" r="5" fill="#0B4F7A"/>
+          <circle cx="89" cy="42.25" r="5" fill="#0B4F7A"/>
+          <rect x="56.25" y="34" width="7.5" height="62" rx="3.5" fill="#0B4F7A"/>
+          <path d="M25 69C24 89 41 104 60 111C79 104 96 89 95 69" stroke="#0B4F7A" stroke-width="7.5" stroke-linecap="round"/>
+          <path d="M18 76L24.5 62L33 74" fill="#0B4F7A"/>
+          <path d="M102 76L95.5 62L87 74" fill="#0B4F7A"/>
+          <rect x="58.75" y="51" width="2.5" height="24" rx="1.25" fill="#FAF8F5"/>
+          <rect x="51" y="59.5" width="18" height="2.5" rx="1.25" fill="#FAF8F5"/>
+        </svg>
+        <div>
+          <span class="block text-base font-bold tracking-[0.22em] text-slateink uppercase leading-none">AnchorPoint Diving</span>
+          <span class="block text-xs text-muted mt-1">Robert L. Groff &bull; PADI SCUBA Instructor #84896</span>
+        </div>
+      </div>
+
+      <div class="text-xs text-muted space-y-1 md:text-right">
+        <p>Emergency First Responder Instructor/Trainer &bull; Emergency Oxygen Provider Instructor/Trainer</p>
+        <p>
+          West Palm Beach, Florida &bull;
+          <a href="mailto:anchorpointdiving1@gmail.com" class="text-navy font-semibold hover:underline">anchorpointdiving1@gmail.com</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX MODAL                                                        -->
+  <!-- ===================================================================== -->
+  <div id="lightbox" class="fixed inset-0 z-50 hidden bg-navy-dark/90 backdrop-blur-sm p-4 sm:p-8 flex items-center justify-center" onclick="closeLightbox()">
+    <div class="max-w-4xl w-full bg-white rounded-3xl overflow-hidden shadow-2xl" onclick="event.stopPropagation()">
+      <div class="relative bg-black">
+        <img id="lightbox-img" src="" alt="" class="w-full max-h-[72vh] object-contain mx-auto" />
+        <button
+          type="button"
+          onclick="closeLightbox()"
+          class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/90 hover:bg-white text-slateink font-bold flex items-center justify-center shadow"
+          aria-label="Close Lightbox"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="p-6">
+        <h3 id="lightbox-title" class="font-editorial text-2xl font-semibold text-slateink"></h3>
+        <p id="lightbox-caption" class="text-sm text-muted mt-1"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE JAVASCRIPT                                                -->
+  <!-- ===================================================================== -->
+  <script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Pre-fill Course & Scroll to Planner
+    function selectCourse(courseName) {
+      const courseSelect = document.getElementById('course-select');
+      for (let i = 0; i < courseSelect.options.length; i++) {
+        if (courseSelect.options[i].value === courseName) {
+          courseSelect.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('planner').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Pre-fill West Palm Guided Dive & Scroll to Planner
+    function selectDive(diveName) {
+      const diveSelect = document.getElementById('dive-site-select');
+      for (let i = 0; i < diveSelect.options.length; i++) {
+        if (diveSelect.options[i].value === diveName) {
+          diveSelect.selectedIndex = i;
+          break;
+        }
+      }
+      document.getElementById('planner').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    // Lightbox Functions
+    function openLightbox(src, title, caption) {
+      document.getElementById('lightbox-img').src = src;
+      document.getElementById('lightbox-title').textContent = title;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('lightbox').classList.remove('hidden');
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.add('hidden');
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeLightbox();
+    });
+
+    // Direct Email Delivery via FormSubmit + Mailto Fallback
+    const form = document.getElementById('concierge-form');
+    const submitBtn = document.getElementById('submit-btn');
+    const feedback = document.getElementById('form-feedback');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const name = document.getElementById('guest-name').value.trim();
+      const email = document.getElementById('guest-email').value.trim();
+      const phone = document.getElementById('guest-phone').value.trim() || 'Not provided';
+      const partySize = document.getElementById('party-size').value;
+      const course = document.getElementById('course-select').value;
+      const poolPref = document.getElementById('pool-preference').value;
+      const diveSite = document.getElementById('dive-site-select').value;
+      const notes = document.getElementById('target-dates').value.trim() || 'No additional notes';
+
+      const subject = `AnchorPoint Concierge Inquiry: ${course} — ${name}`;
+      const mailtoBody = encodeURIComponent(
+        `Name: ${name}\nEmail: ${email}\nPhone: ${phone}\nParty Size: ${partySize}\nPADI Course / Goal: ${course}\nPrivate Pool Preference: ${poolPref}\nWest Palm Beach Dive Focus: ${diveSite}\n\nDates & Notes:\n${notes}`
+      );
+      const mailtoHref = `mailto:anchorpointdiving1@gmail.com?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<span>Sending Request...</span>';
+
+      try {
+        const response = await fetch('https://formsubmit.co/ajax/anchorpointdiving1@gmail.com', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            'Accept': 'application/json'
+          },
+          body: JSON.stringify({
+            _subject: subject,
+            _template: 'table',
+            Name: name,
+            Email: email,
+            Phone: phone,
+            Party_Size: partySize,
+            PADI_Course_or_Goal: course,
+            Private_Pool_Preference: poolPref,
+            West_Palm_Dive_Focus: diveSite,
+            Dates_and_Notes: notes
+          })
+        });
+
+        if (!response.ok) throw new Error('Network response was not ok');
+
+        feedback.className = 'rounded-2xl p-5 text-sm bg-navy-pale border border-navy/30 text-slateink space-y-2';
+        feedback.innerHTML = `
+          <p class="font-bold text-navy">Concierge Request Sent to Robert L. Groff</p>
+          <p>Thank you, <strong>${name}</strong>. Your inquiry for <strong>${course}</strong> (${poolPref}) has been routed to <strong>anchorpointdiving1@gmail.com</strong>.</p>
+          <p class="text-xs text-muted pt-1">Want a copy in your own outbox? <a href="${mailtoHref}" class="text-navy font-semibold underline">Open pre-filled email in your mail app</a>.</p>
+        `;
+        feedback.classList.remove('hidden');
+        form.reset();
+      } catch (err) {
+        feedback.className = 'rounded-2xl p-5 text-sm bg-cream border border-line text-slateink space-y-2';
+        feedback.innerHTML = `
+          <p class="font-bold text-navy">Complete Your Request via Email</p>
+          <p>Click below to send your pre-filled itinerary directly to <strong>anchorpointdiving1@gmail.com</strong>:</p>
+          <a href="${mailtoHref}" class="inline-block mt-2 px-5 py-2.5 rounded-full bg-navy text-white text-xs font-semibold">Open Pre-Filled Email &rarr;</a>
+        `;
+        feedback.classList.remove('hidden');
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = '<span>Send Concierge Request to Robert</span><svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>';
+      }
+    });
+  </script>
+</body>
+</html>
