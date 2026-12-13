@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172b3a">
+<title>How Great Is Our God? | A Small-Group Study</title>
+<style>
+  :root {
+    --navy: #172b3a;
+    --blue: #294b60;
+    --gold: #c7a66a;
+    --cream: #f7f5ef;
+    --ink: #26343d;
+    --muted: #63717a;
+    --white: #fff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--cream); color: var(--ink);
+    font: 17px/1.7 Georgia, "Times New Roman", serif;
+  }
+  a { color: inherit; }
+  .hero {
+    color: var(--white); background:
+      linear-gradient(115deg, rgba(17,37,52,.96), rgba(35,67,86,.88)),
+      radial-gradient(circle at 80% 20%, #8295a0, #172b3a 65%);
+    padding: 72px 22px 64px; text-align: center;
+  }
+  .eyebrow {
+    color: #e4c991; font: 700 12px/1.4 Arial, sans-serif;
+    letter-spacing: .2em; text-transform: uppercase;
+  }
+  h1 {
+    margin: 15px auto 12px; max-width: 900px;
+    font-size: clamp(2.5rem, 7vw, 5rem); line-height: 1.04;
+    font-weight: 400; letter-spacing: -.035em;
+  }
+  .subtitle { color: #e6e9e9; font-size: clamp(1.1rem, 2.4vw, 1.45rem); }
+  .hero-rule { width: 76px; height: 2px; background: var(--gold); margin: 28px auto; }
+  .scripture-line { color: #e6e9e9; font-size: .98rem; }
+  nav {
+    position: sticky; top: 0; z-index: 5; background: rgba(255,255,255,.96);
+    border-bottom: 1px solid #e5e1d8; backdrop-filter: blur(8px);
+  }
+  nav .inner {
+    max-width: 1050px; margin: auto; padding: 0 20px;
+    display: flex; justify-content: center; gap: 26px; flex-wrap: wrap;
+  }
+  nav a {
+    display: block; padding: 13px 0; text-decoration: none;
+    color: var(--blue); font: 700 12px Arial, sans-serif;
+    letter-spacing: .08em; text-transform: uppercase;
+  }
+  nav a:hover { color: #9a7439; }
+  main { max-width: 920px; margin: auto; padding: 50px 22px 80px; }
+  section { scroll-margin-top: 75px; margin: 0 0 58px; }
+  .section-label {
+    color: #9a7439; font: 700 12px Arial, sans-serif;
+    text-transform: uppercase; letter-spacing: .16em;
+  }
+  h2 { color: var(--navy); font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; font-weight: 400; margin: 8px 0 20px; }
+  p { margin: 0 0 16px; }
+  .intro {
+    font-size: 1.12rem; color: #3c4c55;
+    border-left: 3px solid var(--gold); padding-left: 22px;
+  }
+  .video-wrap {
+    overflow: hidden; border-radius: 12px; background: #0c1820;
+    box-shadow: 0 16px 40px rgba(22,40,52,.16);
+  }
+  .video {
+    width: 100%; aspect-ratio: 16 / 9; display: block; border: 0;
+  }
+  .video-link {
+    display: inline-block; margin-top: 14px; color: var(--blue);
+    font: 700 14px Arial, sans-serif; text-decoration-thickness: 1px;
+    text-underline-offset: 4px; overflow-wrap: anywhere;
+  }
+  .question {
+    background: var(--white); border: 1px solid #e8e4db;
+    border-radius: 12px; padding: 26px 28px; margin: 18px 0;
+    box-shadow: 0 5px 18px rgba(31,48,58,.04);
+  }
+  .number {
+    color: #9a7439; font: 700 12px Arial, sans-serif;
+    letter-spacing: .15em; text-transform: uppercase;
+  }
+  h3 { color: var(--navy); font-size: 1.35rem; line-height: 1.35; font-weight: 400; margin: 8px 0 14px; }
+  .reflection { color: #53616a; }
+  .closing {
+    background: var(--navy); color: var(--white); padding: 34px;
+    border-radius: 12px; text-align: center;
+  }
+  .closing blockquote {
+    margin: 12px auto; max-width: 680px; font-size: clamp(1.35rem, 3vw, 1.8rem);
+    line-height: 1.45; font-style: italic;
+  }
+  .closing cite { color: #e4c991; font: 700 12px Arial, sans-serif; letter-spacing: .12em; text-transform: uppercase; }
+  .scripture-list {
+    background: #eeeae0; border-radius: 10px; padding: 18px 22px;
+    color: #46555e; font-size: .95rem;
+  }
+  footer {
+    background: #101f2a; color: #cbd2d5; text-align: center;
+    padding: 25px 18px; font: 12px/1.6 Arial, sans-serif;
+  }
+  @media (max-width: 600px) {
+    .hero { padding: 56px 20px 48px; }
+    nav .inner { gap: 16px; }
+    nav a { font-size: 10px; }
+    .question { padding: 22px 20px; }
+    .closing { padding: 28px 22px; }
+  }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="eyebrow">A Small-Group Bible Study</div>
+  <h1>How Great Is Our God?</h1>
+  <div class="subtitle">Is Our View of God Too Small?</div>
+  <div class="hero-rule"></div>
+  <div class="scripture-line">Isaiah 40:25–31 · Psalm 33:6–22 · Colossians 1:16–17</div>
+</header>
+
+<nav aria-label="Study navigation">
+  <div class="inner">
+    <a href="#video">Watch</a>
+    <a href="#reflection">Reflection</a>
+    <a href="#discussion">Discussion</a>
+    <a href="#closing">Closing Scripture</a>
+  </div>
+</nav>
+
+<main>
+  <section id="video">
+    <div class="section-label">Begin here</div>
+    <h2>Watch the video</h2>
+    <div class="video-wrap">
+      <iframe class="video"
+        src="https://www.youtube-nocookie.com/embed/X1rPalyUshw"
+        title="How Great Is Our God — study video"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allowfullscreen></iframe>
+    </div>
+    <a class="video-link" href="https://www.youtube.com/watch?v=X1rPalyUshw" target="_blank" rel="noopener noreferrer">
+      Open the video directly on YouTube ↗
+    </a>
+  </section>
+
+  <section id="reflection">
+    <div class="section-label">Opening reflection</div>
+    <h2>A God beyond our boundaries</h2>
+    <p class="intro">In <em>How Great Is Our God</em>, Louie Giglio takes us on a journey from the unimaginable vastness of the universe to the intricate complexity of the human body. His message challenges us to reconsider not only how great God is, but how limited our understanding of Him may be.</p>
+    <p>We often measure God's ability against the size of our circumstances rather than measuring our circumstances against the greatness of God.</p>
+    <p>Perhaps the greatest challenge isn't believing that God exists. It's recognizing how often we've reduced Him to someone who fits within the boundaries of our own understanding.</p>
+  </section>
+
+  <section id="discussion">
+    <div class="section-label">Four questions for discussion</div>
+    <h2>Consider, reflect, and discuss</h2>
+
+    <article class="question">
+      <div class="number">Question 01</div>
+      <h3>Have we unintentionally created a God who is only as big as our understanding of Him?</h3>
+      <p class="reflection">Giglio illustrates a universe whose magnitude exceeds our comprehension. Yet we often approach God with expectations, limitations, and assumptions shaped by our human experiences.</p>
+      <p>What might change in our faith, our prayers, and our daily decisions if we genuinely believed God was infinitely greater than the version of Him we've constructed in our minds?</p>
+    </article>
+
+    <article class="question">
+      <div class="number">Question 02</div>
+      <h3>If God is powerful enough to create the universe, why do we sometimes struggle to trust Him with the circumstances of our lives?</h3>
+      <p class="reflection">Isaiah 40 reminds us that the Creator of the heavens also gives strength to the weary.</p>
+      <p>Is our difficulty trusting God really a question of His ability, or is it more often a struggle to surrender our expectations about how He should act?</p>
+    </article>
+
+    <article class="question">
+      <div class="number">Question 03</div>
+      <h3>What is the difference between believing God is great and actually living as though He is?</h3>
+      <p class="reflection">It's one thing to be overwhelmed by the majesty of creation during a powerful presentation. It's another to carry that perspective into Monday morning.</p>
+      <p>If our understanding of God's greatness truly changed today, what would look different in our lives tomorrow?</p>
+    </article>
+
+    <article class="question">
+      <div class="number">Question 04</div>
+      <h3>If God never answered another prayer the way you wanted, would He still be just as great in your eyes?</h3>
+      <p class="reflection">Paul pleaded for his thorn to be removed, but received sustaining grace instead (2 Corinthians 12:7–10). In the furnace narrative, three faithful men trusted God even if He did not deliver them (Daniel 3:16–18). Jesus prayed in Gethsemane with surrender to the Father's will (Luke 22:42).</p>
+      <p>When God's answer is “no,” what does that reveal about whether our faith rests in His character or in the outcome we hoped for?</p>
+    </article>
+  </section>
+
+  <section>
+    <div class="section-label">A thought to carry with you</div>
+    <h2>The greatness of God—and the nearness of God</h2>
+    <p>The same God whose power exceeds our comprehension invites us to trust Him, even when His answer is “no” and His purposes exceed our understanding.</p>
+    <p>Perhaps the most important realization from this video isn't how small we are compared to the universe.</p>
+    <p>It's that the God who created something so unimaginably vast knows us personally.</p>
+    <p>And perhaps that's where genuine faith begins: not when we finally understand everything about God, but when we recognize that we never will.</p>
+  </section>
+
+  <section id="closing" class="closing">
+    <div class="eyebrow">Closing Scripture · NIV</div>
+    <blockquote>“He gives strength to the weary and increases the power of the weak.”</blockquote>
+    <cite>Isaiah 40:29</cite>
+  </section>
+
+  <div class="scripture-list">
+    <strong>Additional Scripture references for this study:</strong><br>
+    Isaiah 40:25–31 · Psalm 33:6–22 · Colossians 1:16–17 · 2 Corinthians 12:7–10 · Daniel 3:16–18 · Luke 22:42
+  </div>
+</main>
+
+<footer>
+  HOW GREAT IS OUR GOD? &nbsp;·&nbsp; A STUDY IN TRUST, SURRENDER, AND THE GREATNESS OF GOD
+</footer>
+</body>
+</html>
